@@ -1,310 +1,2659 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LAXMI SECURITY SYSTEMS & ELECTRICALS | Advanced Security Visakhapatnam</title>
-    <meta name="description" content="Official website of LAXMI SECURITY SYSTEMS & ELECTRICALS. Professional CCTV installation, smart home automation, and electrical services in Visakhapatnam.">
-    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Icons & Animations -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: '#1E3A8A',
-                        secondary: '#EA580C',
-                        accent: '#F59E0B',
-                        dark: '#0F172A'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        heading: ['Poppins', 'sans-serif'],
-                    }
-                }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laxmi Security Systems & Electricals (LSSE) | Smart Surveillance, Enterprise Networks & Intelligent Automation</title>
+  <meta name="description" content="Laxmi Security Systems & Electricals (LSSE) Visakhapatnam. Smart surveillance, enterprise networking, biometric access, alarm systems & intelligent automation. Visit our Old Gajuwaka Experience Store." />
+  <meta name="keywords" content="CCTV Visakhapatnam, LSSE Gajuwaka, Security Systems Vizag, Biometric Access Control, Enterprise Networking, Smart Home Automation" />
+  <link rel="canonical" href="https://laxmisecurity.in" />
+
+  <!-- Open Graph / Social Media Meta -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Laxmi Security Systems & Electricals (LSSE) | Visakhapatnam" />
+  <meta property="og:description" content="360° Security, Enterprise Networks & Smart Automation for Homes, Businesses & Enterprises in Visakhapatnam. Experience Store @ Old Gajuwaka." />
+  <meta property="og:url" content="https://g.co/kgs/1G5VpL" />
+  <meta property="og:site_name" content="Laxmi Security Systems & Electricals" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@LSE_Laxmi" />
+  <meta name="twitter:title" content="Laxmi Security Systems & Electricals (LSSE)" />
+  <meta name="twitter:description" content="Smart Surveillance, Enterprise Networks & Intelligent Automation Solutions in Visakhapatnam." />
+
+  <!-- JSON-LD Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "ProfessionalService"],
+    "name": "Laxmi Security Systems & Electricals",
+    "alternateName": "LSSE",
+    "description": "Smart Surveillance, Enterprise Networks & Intelligent Automation Solutions for Residential and Commercial Infrastructure.",
+    "telephone": ["+919885651904", "+919642491920"],
+    "taxID": "37ATAPT4744M1Z4",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "# 8-11-25, First Floor, Jogavanipalem, Beside Bajaj Showroom, Old Gajuwaka",
+      "addressLocality": "Visakhapatnam",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "530026",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://g.co/kgs/1G5VpL",
+    "sameAs": [
+      "https://youtube.com/@laxmisecuritysystemselectr3663?feature=shared",
+      "https://www.instagram.com/laxmi_secure.syms",
+      "https://twitter.com/LSE_Laxmi",
+      "https://www.facebook.com/Laxmi-security-systams-Electricals-103886415111751"
+    ],
+    "areaServed": "Visakhapatnam"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            lsse: {
+              bg: '#0B1120',
+              surface: '#1E293B',
+              surfaceHover: '#26354D',
+              primary: '#0284C7',
+              accent: '#38BDF8',
+              white: '#F8FAFC',
+              muted: '#94A3B8',
+              border: 'rgba(56, 189, 248, 0.15)',
+              borderDark: 'rgba(255, 255, 255, 0.08)',
+              alert: '#F59E0B',
+              danger: '#EF4444',
+              success: '#10B981'
             }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'ping-slow': 'ping 2.5s cubic-bezier(0, 0, 0.2, 1) infinite'
+          }
         }
-    </script>
+      }
+    };
+  </script>
 
-    <style>
-        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.2); }
-        .hero-bg { background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 58, 138, 0.8) 100%), url('https://images.unsplash.com/photo-1557597774-9d2739f85a76?auto=format&fit=crop&q=80&w=1600'); background-size: cover; background-position: center; }
-        .service-card:hover { transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
-        .whatsapp-pulse { animation: pulse-green 2s infinite; }
-        @keyframes pulse-green { 0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); } 70% { box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); } 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); } }
-    </style>
+  <style>
+    body {
+      background-color: #0B1120;
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    .bg-tech-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    }
+    .glass-nav {
+      background: rgba(11, 17, 32, 0.90);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.12);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 10px 30px -10px rgba(2, 132, 199, 0.3);
+      transform: translateY(-3px);
+    }
+    .nav-link.active {
+      color: #38BDF8;
+      font-weight: 600;
+      position: relative;
+    }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: #38BDF8;
+      border-radius: 9999px;
+      box-shadow: 0 0 8px #38BDF8;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B1120;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 4px;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0284C7;
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #38BDF8;
+      outline-offset: 3px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
-<body class="font-sans text-slate-900 bg-white selection:bg-secondary selection:text-white">
+<body class="bg-lsse-bg text-lsse-white antialiased selection:bg-lsse-primary selection:text-white">
 
-    <!-- Header -->
-    <header class="fixed w-full z-50 transition-all duration-300" id="header">
-        <div class="container mx-auto px-4">
-            <nav class="glass-nav mt-4 rounded-2xl px-6 py-4 flex justify-between items-center shadow-lg">
-                <div class="flex items-center gap-2">
-                    <i class="fas fa-shield-halved text-secondary text-2xl"></i>
-                    <span class="font-heading font-extrabold text-primary text-sm md:text-xl tracking-tight uppercase">
-                        LAXMI SECURITY SYSTEMS <span class="text-secondary">& ELECTRICALS</span>
-                    </span>
-                </div>
-                
-                <ul class="hidden lg:flex gap-6 font-semibold text-[11px] uppercase tracking-wider">
-                    <li><a href="#home" class="hover:text-secondary transition">Home</a></li>
-                    <li><a href="#services" class="hover:text-secondary transition">Services</a></li>
-                    <li><a href="#products" class="hover:text-secondary transition">Products</a></li>
-                    <li><a href="#about" class="hover:text-secondary transition">About</a></li>
-                    <li><a href="#testimonials" class="hover:text-secondary transition">Testimonials</a></li>
-                    <li><a href="#contact" class="hover:text-secondary transition">Contact</a></li>
-                </ul>
+  <!-- TOPBAR -->
+  <div id="topbar" class="w-full bg-[#080d19] border-b border-lsse-border text-xs py-2 px-4 sm:px-6 relative z-50">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <!-- Announcement Banner -->
+      <div class="flex items-center gap-2 text-lsse-white font-medium">
+        <span class="inline-flex items-center justify-center px-2 py-0.5 rounded text-[10px] font-bold bg-lsse-primary/20 text-lsse-accent border border-lsse-accent/30 animate-pulse">
+          ⚡ LIVE DEMO
+        </span>
+        <span class="text-lsse-muted">Visit Store for Free Live Demo @ <strong class="text-lsse-white font-semibold">Old Gajuwaka</strong></span>
+      </div>
 
-                <a href="#contact" class="hidden xl:block bg-primary hover:bg-secondary text-white px-5 py-2 rounded-xl font-bold text-xs transition-all transform hover:scale-105">
-                    FREE INSPECTION
-                </a>
+      <!-- Quick Info, GSTIN & Channels -->
+      <div class="flex items-center flex-wrap gap-4 text-lsse-muted text-[11px]">
+        <!-- GSTIN Badge -->
+        <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-lsse-surface/80 border border-lsse-borderDark text-lsse-white font-mono">
+          <i class="fa-solid fa-shield-check text-lsse-accent text-[10px]"></i>
+          <span>GSTIN: 37ATAPT4744M1Z4</span>
+        </span>
 
-                <button class="lg:hidden text-primary text-2xl" id="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </nav>
+        <!-- Direct Phone Link -->
+        <div class="flex items-center gap-3">
+          <a href="tel:+919885651904" class="hover:text-lsse-accent transition-colors flex items-center gap-1.5" aria-label="Call +91 9885651904">
+            <i class="fa-solid fa-phone text-lsse-accent text-[11px]"></i>
+            <span class="font-semibold text-lsse-white">+91 9885651904</span>
+          </a>
+          <span class="hidden sm:inline text-lsse-borderDark">|</span>
+          <a href="tel:+919642491920" class="hidden sm:flex hover:text-lsse-accent transition-colors items-center gap-1.5" aria-label="Call +91 9642491920">
+            <span class="text-lsse-white">+91 9642491920</span>
+          </a>
         </div>
-    </header>
 
-    <!-- Mobile Navigation Overlay -->
-    <div id="mobile-menu" class="fixed inset-0 bg-dark/95 z-[60] flex flex-col items-center justify-center gap-8 text-white translate-x-full transition-transform duration-300">
-        <button id="close-menu" class="absolute top-8 right-8 text-3xl"><i class="fas fa-times"></i></button>
-        <p class="text-secondary font-bold text-xs tracking-widest uppercase">Laxmi Security Systems & Electricals</p>
-        <a href="#home" class="text-2xl font-bold">Home</a>
-        <a href="#services" class="text-2xl font-bold">Services</a>
-        <a href="#products" class="text-2xl font-bold">Products</a>
-        <a href="#about" class="text-2xl font-bold">About Us</a>
-        <a href="#contact" class="text-2xl font-bold bg-secondary px-8 py-3 rounded-full">Contact Now</a>
+        <!-- WhatsApp Shortcut -->
+        <a href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20would%20like%20to%20discuss%20a%20security%2Fnetworking%2Fautomation%20requirement." 
+           target="_blank" rel="noopener noreferrer" 
+           class="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors font-medium"
+           aria-label="Chat on WhatsApp">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+
+        <!-- Social Icons -->
+        <div class="hidden lg:flex items-center gap-2.5 pl-2 border-l border-lsse-borderDark">
+          <a href="https://youtube.com/@laxmisecuritysystemselectr3663?feature=shared" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition-colors" aria-label="YouTube Channel">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.instagram.com/laxmi_secure.syms" target="_blank" rel="noopener noreferrer" class="hover:text-pink-400 transition-colors" aria-label="Instagram Profile">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://twitter.com/LSE_Laxmi" target="_blank" rel="noopener noreferrer" class="hover:text-lsse-accent transition-colors" aria-label="Twitter X Account">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="https://www.facebook.com/Laxmi-security-systams-Electricals-103886415111751" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors" aria-label="Facebook Page">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY GLASS NAVBAR -->
+  <header id="main-header" class="sticky top-0 w-full z-40 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo / Mark -->
+      <a href="#hero" class="flex items-center gap-3.5 group focus:outline-none" aria-label="LSSE Home">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-lsse-primary to-[#0f172a] border border-lsse-accent/40 flex items-center justify-center shadow-lg shadow-lsse-primary/20 group-hover:border-lsse-accent transition-all duration-300">
+          <div class="relative flex items-center justify-center">
+            <i class="fa-solid fa-shield-halved text-lsse-accent text-lg"></i>
+            <span class="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-lsse-accent animate-ping-slow"></span>
+          </div>
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="text-xl font-extrabold tracking-wider text-white group-hover:text-lsse-accent transition-colors">LSSE</span>
+          </div>
+          <span class="text-[11px] font-medium tracking-tight text-lsse-muted truncate max-w-[210px] sm:max-w-none">
+            Laxmi Security Systems & Electricals
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link text-sm font-medium text-lsse-muted hover:text-lsse-white transition-colors" id="nav-hero">Home</a>
+        <a href="#products" class="nav-link text-sm font-medium text-lsse-muted hover:text-lsse-white transition-colors" id="nav-products">Products</a>
+        <a href="#services" class="nav-link text-sm font-medium text-lsse-muted hover:text-lsse-white transition-colors" id="nav-services">Solutions & Services</a>
+        <a href="#store" class="nav-link text-sm font-medium text-lsse-muted hover:text-lsse-white transition-colors" id="nav-store">Experience Store</a>
+        <a href="#contact" class="nav-link text-sm font-medium text-lsse-muted hover:text-lsse-white transition-colors" id="nav-contact">Contact</a>
+      </nav>
+
+      <!-- Action Button & Mobile Hamburger -->
+      <div class="flex items-center gap-4">
+        <a href="#quote" 
+           class="relative inline-flex items-center justify-center gap-2.5 px-5 py-2.5 rounded-lg font-semibold text-xs text-white bg-gradient-to-r from-lsse-primary to-sky-600 hover:from-sky-500 hover:to-lsse-primary shadow-lg shadow-lsse-primary/25 border border-sky-400/30 hover:border-sky-300 transition-all duration-300 group"
+           id="header-cta-survey">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-300 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
+          </span>
+          <span>Request Site Survey</span>
+          <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" 
+                type="button" 
+                class="md:hidden w-10 h-10 rounded-lg bg-lsse-surface border border-lsse-border flex items-center justify-center text-lsse-muted hover:text-white focus:outline-none"
+                aria-expanded="false" 
+                aria-controls="mobile-menu-drawer"
+                aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars text-lg" id="menu-icon-bars"></i>
+          <i class="fa-solid fa-xmark text-lg hidden" id="menu-icon-close"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MOBILE MENU DRAWER -->
+  <div id="mobile-menu-drawer" 
+       class="fixed inset-0 top-[115px] z-40 bg-[#0B1120]/95 backdrop-blur-xl border-t border-lsse-border md:hidden transition-all duration-300 opacity-0 pointer-events-none -translate-y-4 flex flex-col p-6 overflow-y-auto">
+    <div class="space-y-3 mb-6">
+      <a href="#hero" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-lsse-white hover:bg-lsse-surface hover:text-lsse-accent border border-transparent hover:border-lsse-border">
+        <i class="fa-solid fa-house w-6 text-lsse-accent"></i> Home
+      </a>
+      <a href="#products" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-lsse-white hover:bg-lsse-surface hover:text-lsse-accent border border-transparent hover:border-lsse-border">
+        <i class="fa-solid fa-camera w-6 text-lsse-accent"></i> Products
+      </a>
+      <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-lsse-white hover:bg-lsse-surface hover:text-lsse-accent border border-transparent hover:border-lsse-border">
+        <i class="fa-solid fa-network-wired w-6 text-lsse-accent"></i> Solutions & Services
+      </a>
+      <a href="#store" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-lsse-white hover:bg-lsse-surface hover:text-lsse-accent border border-transparent hover:border-lsse-border">
+        <i class="fa-solid fa-store w-6 text-lsse-accent"></i> Experience Store
+      </a>
+      <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-lsse-white hover:bg-lsse-surface hover:text-lsse-accent border border-transparent hover:border-lsse-border">
+        <i class="fa-solid fa-address-book w-6 text-lsse-accent"></i> Contact & Support
+      </a>
     </div>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-bg min-h-screen flex items-center pt-20 text-white overflow-hidden">
-        <div class="container mx-auto px-4 relative z-10">
-            <div class="max-w-4xl" data-aos="fade-right">
-                <div class="inline-block bg-white/10 backdrop-blur-md border border-white/20 px-4 py-1 rounded-full mb-6">
-                    <span class="text-accent font-bold tracking-widest text-xs uppercase">Visakhapatnam's Trusted Partner</span>
-                </div>
-                <h1 class="text-4xl md:text-7xl font-heading font-extrabold mb-6 leading-tight">
-                    Secure Your Future with <span class="text-accent italic">LAXMI SECURITY SYSTEMS & ELECTRICALS</span>
-                </h1>
-                <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl leading-relaxed">
-                    Premium CCTV installation, smart home automation, and electrical solutions for homes and businesses in Vizag with 24/7 technical support.
-                </p>
-                
-                <div class="flex flex-col sm:flex-row gap-4 mb-16">
-                    <a href="#contact" class="bg-secondary hover:bg-orange-700 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all flex items-center justify-center gap-3 shadow-xl shadow-secondary/20">
-                        Get Free Site Inspection <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="tel:+919885651904" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all flex items-center justify-center gap-3">
-                        <i class="fas fa-phone-volume"></i> +91 9885651904
-                    </a>
-                </div>
-
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="flex items-center gap-3"><i class="fas fa-check-circle text-accent"></i><span class="text-sm font-semibold">500+ Projects</span></div>
-                    <div class="flex items-center gap-3"><i class="fas fa-check-circle text-accent"></i><span class="text-sm font-semibold">24/7 Support</span></div>
-                    <div class="flex items-center gap-3"><i class="fas fa-check-circle text-accent"></i><span class="text-sm font-semibold">Certified Techs</span></div>
-                    <div class="flex items-center gap-3"><i class="fas fa-check-circle text-accent"></i><span class="text-sm font-semibold">Smart Solutions</span></div>
-                </div>
-            </div>
+    <!-- Mobile Drawer Contact Cards -->
+    <div class="mt-auto pt-6 border-t border-lsse-border/40 space-y-3">
+      <div class="p-3.5 rounded-lg bg-lsse-surface border border-lsse-border/60 text-xs">
+        <div class="text-lsse-muted font-medium mb-1">Direct Helpline:</div>
+        <div class="flex items-center gap-3 font-semibold text-lsse-white">
+          <a href="tel:+919885651904" class="text-lsse-accent hover:underline">+91 9885651904</a>
+          <span>•</span>
+          <a href="tel:+919642491920" class="text-lsse-white hover:underline">+91 9642491920</a>
         </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-24 bg-slate-50">
-        <div class="container mx-auto px-4 text-center mb-16">
-            <h2 class="text-primary font-heading font-extrabold text-4xl mb-4 uppercase">Our Professional Services</h2>
-            <div class="w-24 h-1.5 bg-secondary mx-auto rounded-full mb-6"></div>
-            <p class="text-slate-600 max-w-2xl mx-auto">Providing high-end security architecture for residential and commercial spaces.</p>
-        </div>
-        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="service-card bg-white p-10 rounded-[2rem] shadow-sm transition-all" data-aos="fade-up">
-                <i class="fas fa-camera text-4xl text-secondary mb-6"></i>
-                <h3 class="text-xl font-bold mb-4">CCTV Installation</h3>
-                <p class="text-slate-600 mb-6">HD & IP camera setup with remote mobile monitoring and night vision capabilities.</p>
-                <ul class="text-sm space-y-2 text-slate-500 font-semibold italic">
-                    <li>- Mobile App Integration</li>
-                    <li>- Cloud Backup Options</li>
-                </ul>
-            </div>
-            <div class="service-card bg-white p-10 rounded-[2rem] shadow-sm transition-all" data-aos="fade-up" data-aos-delay="100">
-                <i class="fas fa-fingerprint text-4xl text-secondary mb-6"></i>
-                <h3 class="text-xl font-bold mb-4">Access Control</h3>
-                <p class="text-slate-600 mb-6">Biometric attendance, RFID card entry, and high-security smart locking systems.</p>
-                <ul class="text-sm space-y-2 text-slate-500 font-semibold italic">
-                    <li>- Visitor Management</li>
-                    <li>- Video Door Phones</li>
-                </ul>
-            </div>
-            <div class="service-card bg-white p-10 rounded-[2rem] shadow-sm transition-all" data-aos="fade-up" data-aos-delay="200">
-                <i class="fas fa-house-laptop text-4xl text-secondary mb-6"></i>
-                <h3 class="text-xl font-bold mb-4">Home Automation</h3>
-                <p class="text-slate-600 mb-6">Voice-controlled lighting, smart switches, and app-based appliance management.</p>
-                <ul class="text-sm space-y-2 text-slate-500 font-semibold italic">
-                    <li>- Alexa & Google Home</li>
-                    <li>- Smart Curtain Control</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Us (Statistics) -->
-    <section class="py-24 bg-dark text-white">
-        <div class="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div data-aos="fade-right">
-                <h2 class="text-3xl font-heading font-extrabold mb-8 uppercase tracking-wide">
-                    Why Choose <span class="text-secondary">LAXMI SECURITY SYSTEMS & ELECTRICALS?</span>
-                </h2>
-                <div class="space-y-8">
-                    <div class="flex gap-4">
-                        <div class="bg-secondary/20 p-4 rounded-2xl text-secondary"><i class="fas fa-user-tie text-2xl"></i></div>
-                        <div>
-                            <h4 class="text-xl font-bold">Expert Technicians</h4>
-                            <p class="text-slate-400">Our professionals ensure high-quality installation with 100% precision.</p>
-                        </div>
-                    </div>
-                    <div class="flex gap-4">
-                        <div class="bg-secondary/20 p-4 rounded-2xl text-secondary"><i class="fas fa-box-open text-2xl"></i></div>
-                        <div>
-                            <h4 class="text-xl font-bold">Premium Products</h4>
-                            <p class="text-slate-400">We use only top-tier brands for maximum performance and durability.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="grid grid-cols-2 gap-4" data-aos="zoom-in">
-                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl text-center">
-                    <p class="text-5xl font-extrabold text-accent">500+</p>
-                    <p class="text-xs uppercase font-bold tracking-widest mt-2">Projects</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 p-10 rounded-3xl text-center">
-                    <p class="text-5xl font-extrabold text-accent">5+</p>
-                    <p class="text-xs uppercase font-bold tracking-widest mt-2">Years</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-24 bg-white">
-        <div class="container mx-auto px-4 flex flex-col lg:flex-row gap-16 items-center">
-            <div class="lg:w-1/2" data-aos="fade-right">
-                <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=800" alt="About Us" class="rounded-[3rem] shadow-2xl">
-            </div>
-            <div class="lg:w-1/2" data-aos="fade-left">
-                <h2 class="text-secondary font-bold text-sm tracking-widest uppercase mb-4">About the Company</h2>
-                <h3 class="text-4xl font-heading font-extrabold text-primary mb-6 uppercase leading-tight">
-                    LAXMI SECURITY SYSTEMS & ELECTRICALS
-                </h3>
-                <p class="text-slate-600 mb-6 leading-relaxed">
-                    Based in Visakhapatnam, we are pioneers in modern surveillance and smart electrical services. Since our establishment, we have served over 500+ residential and commercial clients across Andhra Pradesh.
-                </p>
-                <div class="grid grid-cols-2 gap-8 mb-8">
-                    <div class="border-l-4 border-secondary pl-4 italic font-bold text-primary">"To provide safety through intelligence."</div>
-                    <div class="border-l-4 border-accent pl-4 italic font-bold text-primary">"To become Vizag's #1 Security Partner."</div>
-                </div>
-                <a href="#contact" class="inline-block bg-primary text-white font-bold px-8 py-4 rounded-xl hover:bg-secondary transition-all">LEARN MORE ABOUT US</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 bg-slate-50">
-        <div class="container mx-auto px-4">
-            <div class="bg-white rounded-[3rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
-                <div class="lg:w-1/2 bg-primary p-12 md:p-16 text-white relative">
-                    <h2 class="text-3xl font-heading font-extrabold mb-8 uppercase">Reach Out to Us</h2>
-                    <div class="space-y-8">
-                        <div class="flex gap-6"><i class="fas fa-map-marker-alt text-accent text-2xl"></i>
-                            <p>#8-11-25, 1st Floor, Old Gajuwaka, Visakhapatnam, AP</p>
-                        </div>
-                        <div class="flex gap-6"><i class="fas fa-phone-alt text-accent text-2xl"></i>
-                            <p class="text-xl font-bold">+91 98856 51904</p>
-                        </div>
-                        <div class="flex gap-6"><i class="fas fa-envelope text-accent text-2xl"></i>
-                            <p>laxmicctvelectricals@gmail.com</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="lg:w-1/2 p-12 md:p-16">
-                    <form action="https://formspree.io/f/xovaazev" method="POST" class="space-y-6">
-                        <input type="text" name="full_name" placeholder="Full Name" required class="w-full border-none bg-slate-100 rounded-xl p-4 focus:ring-2 focus:ring-secondary">
-                        <input type="tel" name="phone" placeholder="Mobile Number" required class="w-full border-none bg-slate-100 rounded-xl p-4 focus:ring-2 focus:ring-secondary">
-                        <select name="service" class="w-full border-none bg-slate-100 rounded-xl p-4 focus:ring-2 focus:ring-secondary">
-                            <option>CCTV Systems</option>
-                            <option>Automation</option>
-                            <option>Electrical</option>
-                        </select>
-                        <textarea name="message" rows="4" placeholder="Your Message" class="w-full border-none bg-slate-100 rounded-xl p-4 focus:ring-2 focus:ring-secondary"></textarea>
-                        <button type="submit" class="w-full bg-secondary text-white font-bold py-4 rounded-xl shadow-lg hover:bg-primary transition-all uppercase tracking-widest">Submit Request</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white pt-20 pb-10">
-        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-white/10 pb-16">
-            <div class="md:col-span-2">
-                <div class="flex items-center gap-2 mb-6 text-xl font-heading font-extrabold uppercase tracking-tight">
-                    <i class="fas fa-shield-halved text-secondary"></i> LAXMI SECURITY SYSTEMS & ELECTRICALS
-                </div>
-                <p class="text-slate-400 max-w-sm">Advanced security, automation, and electrical solutions for residential and commercial projects in Visakhapatnam.</p>
-            </div>
-            <div>
-                <h4 class="font-bold mb-6 uppercase text-xs tracking-widest text-secondary">Quick Navigation</h4>
-                <ul class="space-y-3 text-slate-400 text-sm">
-                    <li><a href="#home" class="hover:text-white">Home</a></li>
-                    <li><a href="#services" class="hover:text-white">Services</a></li>
-                    <li><a href="#products" class="hover:text-white">Products</a></li>
-                    <li><a href="#about" class="hover:text-white">About Us</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="font-bold mb-6 uppercase text-xs tracking-widest text-secondary">Contact Info</h4>
-                <p class="text-white text-lg font-bold">+91 98856 51904</p>
-                <p class="text-slate-400 text-sm mt-2">Old Gajuwaka, Vizag</p>
-            </div>
-        </div>
-        <div class="container mx-auto px-4 pt-10 text-center text-slate-500 text-xs tracking-widest uppercase font-bold">
-            © 2026 LAXMI SECURITY SYSTEMS & ELECTRICALS. All Rights Reserved.
-        </div>
-    </footer>
-
-    <!-- Floating Actions -->
-    <div class="fixed bottom-6 right-6 z-[100] flex flex-col gap-4">
-        <a href="https://wa.me/919885651904" target="_blank" class="w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-2xl whatsapp-pulse transition hover:scale-110">
-            <i class="fab fa-whatsapp text-3xl"></i>
-        </a>
-        <a href="tel:+919885651904" class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center shadow-2xl transition hover:scale-110">
-            <i class="fas fa-phone-alt text-xl"></i>
-        </a>
+      </div>
+      <a href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20would%20like%20to%20discuss%20a%20security%20requirement." 
+         class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-emerald-600/20 text-emerald-400 border border-emerald-500/30 font-semibold text-sm">
+        <i class="fa-brands fa-whatsapp text-base"></i> Chat on WhatsApp
+      </a>
+      <div class="text-[11px] text-center text-lsse-muted pt-2 font-mono">
+        GSTIN: 37ATAPT4744M1Z4 • Old Gajuwaka, Vizag
+      </div>
     </div>
+  </div>
 
-    <!-- Scripts -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ duration: 1000, once: true });
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden bg-tech-grid border-b border-lsse-border/60">
+    <!-- Ambient Glow Effects -->
+    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-lsse-primary/15 blur-[120px] pointer-events-none rounded-full"></div>
+    <div class="absolute top-1/3 -left-32 w-96 h-96 bg-lsse-accent/10 blur-[140px] pointer-events-none rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
         
-        const btn = document.getElementById('mobile-menu-btn');
-        const menu = document.getElementById('mobile-menu');
-        const close = document.getElementById('close-menu');
+        <!-- Left: Headline, Value Proposition, Action CTAs -->
+        <div class="lg:col-span-7 flex flex-col items-start text-left">
+          
+          <!-- Eyebrow Badge -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-lsse-surface border border-lsse-accent/30 text-lsse-accent text-xs font-semibold tracking-wider uppercase mb-6 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-lsse-accent animate-ping-slow"></span>
+            <span>SMART SECURITY • NETWORKS • AUTOMATION</span>
+          </div>
 
-        btn.onclick = () => menu.classList.remove('translate-x-full');
-        close.onclick = () => menu.classList.add('translate-x-full');
-        menu.querySelectorAll('a').forEach(l => l.onclick = () => menu.classList.add('translate-x-full'));
-    </script>
+          <!-- Main Enterprise Headline -->
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+            360° <span class="text-transparent bg-clip-text bg-gradient-to-r from-lsse-accent via-sky-300 to-lsse-primary">Security</span> & Smart Infrastructure for Homes, Businesses & Enterprises
+          </h1>
+
+          <!-- Supporting Copy -->
+          <p class="text-base sm:text-lg text-lsse-muted leading-relaxed mb-8 max-w-2xl font-normal">
+            Laxmi Security Systems & Electricals (LSSE) engineers comprehensive surveillance, enterprise-grade networking, biometric access control, intruder alarm systems, and intelligent smart automation. Backed by certified technical installation, robust commissioning, and our physical <strong class="text-lsse-white font-semibold">Old Gajuwaka Experience Store</strong> in Visakhapatnam.
+          </p>
+
+          <!-- Primary CTAs Grid -->
+          <div class="flex flex-wrap items-center gap-4 w-full sm:w-auto mb-10">
+            <a href="#products" 
+               class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-bold text-sm text-white bg-gradient-to-r from-lsse-primary to-sky-600 hover:from-sky-500 hover:to-lsse-primary shadow-xl shadow-lsse-primary/30 border border-sky-400/40 transition-all duration-300 hover:scale-[1.02] focus:scale-[0.98]"
+               id="hero-cta-explore">
+              <i class="fa-solid fa-cubes-stacked text-xs"></i>
+              <span>Explore Solutions</span>
+            </a>
+
+            <a href="#store" 
+               class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-bold text-sm text-lsse-white bg-lsse-surface/80 hover:bg-lsse-surface border border-lsse-border hover:border-lsse-accent/60 shadow-lg transition-all duration-300 hover:scale-[1.02]"
+               id="hero-cta-demo">
+              <i class="fa-solid fa-store text-lsse-accent text-xs"></i>
+              <span>Book Free Live Demo</span>
+            </a>
+
+            <a href="tel:+919885651904" 
+               class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl text-sm font-semibold text-lsse-muted hover:text-lsse-accent transition-colors"
+               id="hero-cta-call">
+              <i class="fa-solid fa-phone text-xs"></i>
+              <span>Call LSSE</span>
+            </a>
+          </div>
+
+          <!-- Local Presence & Trust Highlights -->
+          <div class="flex flex-wrap items-center gap-6 pt-6 border-t border-lsse-border/50 text-xs text-lsse-muted">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-lsse-accent"></i>
+              <span>Old Gajuwaka, Visakhapatnam</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-file-invoice text-lsse-accent"></i>
+              <span>GST Verified: 37ATAPT4744M1Z4</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-clock text-lsse-accent"></i>
+              <span>Same-Day Site Survey Scheduling</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Sophisticated Abstract Enterprise Security Visual -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative w-full max-w-lg mx-auto">
+            
+            <!-- Outer Glow Frame -->
+            <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-lsse-primary/30 to-lsse-accent/30 blur-lg opacity-70"></div>
+
+            <!-- Terminal / Architecture Dashboard Card -->
+            <div class="relative rounded-2xl bg-lsse-surface border border-lsse-accent/30 p-5 shadow-2xl overflow-hidden">
+              
+              <!-- Console Header -->
+              <div class="flex items-center justify-between pb-4 border-b border-lsse-border/80">
+                <div class="flex items-center gap-2">
+                  <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+                  <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                  <span class="ml-2 font-mono text-[11px] text-lsse-muted">lsse-command-matrix // v4.2</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> SYSTEM ARMED
+                </span>
+              </div>
+
+              <!-- Interactive Topology Graphic (Inline SVG) -->
+              <div class="py-4 relative">
+                <svg viewBox="0 0 400 240" class="w-full h-auto text-lsse-accent" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Grid Pattern lines -->
+                  <defs>
+                    <pattern id="sec-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(56, 189, 248, 0.08)" stroke-width="1"/>
+                    </pattern>
+                    <linearGradient id="cyan-glow" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#38BDF8"/>
+                      <stop offset="100%" stop-color="#0284C7"/>
+                    </linearGradient>
+                  </defs>
+                  
+                  <rect width="400" height="240" fill="url(#sec-grid)"/>
+
+                  <!-- Central Hub Controller -->
+                  <circle cx="200" cy="120" r="32" fill="#0B1120" stroke="url(#cyan-glow)" stroke-width="2"/>
+                  <circle cx="200" cy="120" r="42" stroke="rgba(56, 189, 248, 0.2)" stroke-dasharray="4 4" class="animate-spin" style="animation-duration: 20s;"/>
+                  
+                  <!-- Central Icon -->
+                  <path d="M192 112 H208 V128 H192 Z" fill="#0284C7"/>
+                  <circle cx="200" cy="120" r="6" fill="#38BDF8"/>
+
+                  <!-- Node 1: PTZ Surveillance (Top Left) -->
+                  <line x1="200" y1="120" x2="80" y2="60" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+                  <rect x="55" y="38" width="50" height="44" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                  <circle cx="80" cy="60" r="8" fill="#0B1120" stroke="#38BDF8" stroke-width="1.5"/>
+                  <circle cx="80" cy="60" r="3" fill="#EF4444"/>
+
+                  <!-- Node 2: Enterprise Fiber Switch (Top Right) -->
+                  <line x1="200" y1="120" x2="320" y2="60" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+                  <rect x="295" y="38" width="50" height="44" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                  <path d="M308 55 H332 M308 65 H332" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+                  <!-- Node 3: Biometric Access (Bottom Left) -->
+                  <line x1="200" y1="120" x2="80" y2="180" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+                  <rect x="55" y="158" width="50" height="44" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                  <path d="M74 180 C74 175 86 175 86 180 C86 185 74 185 74 190" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+
+                  <!-- Node 4: Intruder Alarm & Smart Automation (Bottom Right) -->
+                  <line x1="200" y1="120" x2="320" y2="180" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+                  <rect x="295" y="158" width="50" height="44" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5"/>
+                  <path d="M315 170 L325 180 L315 190" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+
+                  <!-- Data packets traveling along lines -->
+                  <circle cx="140" cy="90" r="3" fill="#38BDF8" class="animate-ping-slow"/>
+                  <circle cx="260" cy="90" r="3" fill="#38BDF8" class="animate-ping-slow"/>
+                </svg>
+
+                <!-- Floating live readout labels -->
+                <div class="absolute top-2 left-2 px-2 py-1 rounded bg-[#0B1120]/90 border border-lsse-border text-[10px] font-mono text-lsse-accent">
+                  <i class="fa-solid fa-video text-[9px] mr-1"></i> CAM_FEED_01: 4K OK
+                </div>
+                <div class="absolute top-2 right-2 px-2 py-1 rounded bg-[#0B1120]/90 border border-lsse-border text-[10px] font-mono text-emerald-400">
+                  <i class="fa-solid fa-server text-[9px] mr-1"></i> POE_SWITCH: 1Gbps
+                </div>
+                <div class="absolute bottom-2 left-2 px-2 py-1 rounded bg-[#0B1120]/90 border border-lsse-border text-[10px] font-mono text-lsse-white">
+                  <i class="fa-solid fa-fingerprint text-[9px] mr-1 text-lsse-accent"></i> ACCESS: SYNCHRONIZED
+                </div>
+                <div class="absolute bottom-2 right-2 px-2 py-1 rounded bg-[#0B1120]/90 border border-lsse-border text-[10px] font-mono text-amber-400">
+                  <i class="fa-solid fa-bell text-[9px] mr-1"></i> SENSORS: 24 AUDITED
+                </div>
+              </div>
+
+              <!-- Operational Status Strip -->
+              <div class="grid grid-cols-3 gap-2 pt-3 border-t border-lsse-border/80 text-center font-mono text-[11px]">
+                <div class="p-2 rounded bg-[#0B1120] border border-lsse-border/60">
+                  <div class="text-lsse-muted text-[9px] uppercase">Surveillance</div>
+                  <div class="text-lsse-accent font-semibold">HD / IP / 4G</div>
+                </div>
+                <div class="p-2 rounded bg-[#0B1120] border border-lsse-border/60">
+                  <div class="text-lsse-muted text-[9px] uppercase">Mesh Network</div>
+                  <div class="text-emerald-400 font-semibold">Zero Latency</div>
+                </div>
+                <div class="p-2 rounded bg-[#0B1120] border border-lsse-border/60">
+                  <div class="text-lsse-muted text-[9px] uppercase">Experience</div>
+                  <div class="text-lsse-white font-semibold">Store Live</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STATISTICS GRID -->
+  <section class="relative z-20 -mt-8 max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      
+      <!-- Stat 1 -->
+      <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col items-center sm:items-start text-center sm:text-left">
+        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-lsse-accent to-lsse-primary font-mono mb-1">
+          100%
+        </div>
+        <div class="text-xs font-bold text-lsse-white uppercase tracking-wider">
+          Commissioning Focus
+        </div>
+        <p class="text-[11px] text-lsse-muted mt-1 hidden sm:block">
+          End-to-end cable dressing, verification & storage audits.
+        </p>
+      </div>
+
+      <!-- Stat 2 -->
+      <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col items-center sm:items-start text-center sm:text-left">
+        <div class="text-lg sm:text-xl lg:text-2xl font-extrabold text-lsse-accent font-sans mb-1 pt-1">
+          Residential + Commercial
+        </div>
+        <div class="text-xs font-bold text-lsse-white uppercase tracking-wider">
+          Solutions
+        </div>
+        <p class="text-[11px] text-lsse-muted mt-1 hidden sm:block">
+          Tailored from individual homes to multi-floor enterprises.
+        </p>
+      </div>
+
+      <!-- Stat 3 -->
+      <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col items-center sm:items-start text-center sm:text-left">
+        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-lsse-accent to-lsse-primary font-mono mb-1">
+          24/7
+        </div>
+        <div class="text-xs font-bold text-lsse-white uppercase tracking-wider">
+          Support Availability
+        </div>
+        <p class="text-[11px] text-lsse-muted mt-1 hidden sm:block">
+          Direct helpline and rapid technical assistance across Vizag.
+        </p>
+      </div>
+
+      <!-- Stat 4 -->
+      <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col items-center sm:items-start text-center sm:text-left">
+        <div class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-lsse-white font-mono mb-1">
+          Technical
+        </div>
+        <div class="text-xs font-bold text-lsse-white uppercase tracking-wider">
+          Installation Team
+        </div>
+        <p class="text-[11px] text-lsse-muted mt-1 hidden sm:block">
+          Skilled engineers handling camera positioning & networking.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BRANDS WE DEAL WITH (Marquee / Strip) -->
+  <section class="py-12 border-b border-lsse-border/40 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 mb-4 text-center">
+      <span class="text-xs font-semibold tracking-widest text-lsse-muted uppercase font-mono">
+        ENTERPRISE HARDWARE & LEADING BRANDS WE DEAL WITH
+      </span>
+    </div>
+    <div class="relative w-full overflow-hidden flex items-center py-3">
+      <!-- Gradient Fade Edges -->
+      <div class="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-lsse-bg to-transparent z-10 pointer-events-none"></div>
+      <div class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-lsse-bg to-transparent z-10 pointer-events-none"></div>
+      
+      <!-- Brands Carousel Badges -->
+      <div class="flex gap-4 flex-nowrap shrink-0 animate-marquee">
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">HIKVISION</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">CP-PLUS</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">ZKTeco</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">HONEYWELL</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">D-LINK</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">TP-LINK</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">eSSL</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">REALTIME</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">IMOU</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">QUBO</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">HIFOCUS</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">PRAMA</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">PRIZOR</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">HIXECURE</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">SECURUS</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">NOTIFIER</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">WESTERN DIGITAL (WD)</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">SEAGATE</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">TOSHIBA</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">WALL RACK</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">OMEDA</span>
+        <span class="px-4 py-2 rounded-lg bg-lsse-surface/60 border border-lsse-border text-xs font-semibold text-lsse-muted hover:text-lsse-accent hover:border-lsse-accent transition-colors">ZEBRONICS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION (Interactive 5 Verticals) -->
+  <section id="products" class="py-20 lg:py-28 relative bg-tech-grid border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-primary/20 border border-lsse-accent/30 text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+            <i class="fa-solid fa-microchip"></i> HARDWARE & SYSTEM PORTFOLIO
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Security & Infrastructure Solutions
+          </h2>
+          <p class="text-lsse-muted text-base mt-2 max-w-2xl">
+            Integrated technology solutions designed around your site, security requirements, and budget.
+          </p>
+        </div>
+
+        <!-- Product Filter Mechanism -->
+        <div class="flex flex-wrap gap-2" id="product-filters" role="tablist" aria-label="Product categories">
+          <button type="button" data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-primary text-white border border-lsse-accent shadow-sm transition-all" role="tab" aria-selected="true">
+            All Systems (5)
+          </button>
+          <button type="button" data-filter="surveillance" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all" role="tab" aria-selected="false">
+            Surveillance
+          </button>
+          <button type="button" data-filter="network" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all" role="tab" aria-selected="false">
+            Networks
+          </button>
+          <button type="button" data-filter="biometric" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all" role="tab" aria-selected="false">
+            Biometrics
+          </button>
+          <button type="button" data-filter="alarms" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all" role="tab" aria-selected="false">
+            Alarms
+          </button>
+          <button type="button" data-filter="automation" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all" role="tab" aria-selected="false">
+            Smart Home
+          </button>
+        </div>
+      </div>
+
+      <!-- 5 Interactive Product Vertical Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="product-cards-grid">
+        
+        <!-- PRODUCT 01 — SURVEILLANCE SYSTEMS -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group product-card" data-category="surveillance">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-lsse-accent px-2.5 py-1 rounded bg-lsse-surface border border-lsse-accent/30">
+                PRODUCT 01
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-video text-base"></i>
+              </div>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-lsse-accent transition-colors">
+              Surveillance Systems
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-5">
+              High-definition analog and intelligent IP network visual monitoring with remote mobile viewing and crystal-clear night vision.
+            </p>
+
+            <div class="border-t border-lsse-border/50 pt-4 mb-6">
+              <div class="text-[11px] font-mono text-lsse-accent font-semibold uppercase mb-2.5">Included Systems & Form Factors:</div>
+              <ul class="grid grid-cols-2 gap-2 text-xs text-lsse-white">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Wired Analog / HD CCTV</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> IP / Network Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> 4G SIM Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Wi-Fi Smart Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Solar Powered Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Commercial DVR / NVR</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> PTZ 360° Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Bullet Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Dome Cameras</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Video Door Phones</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Digital Smart Door Locks</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" 
+                  onclick="selectServiceAndScroll('CCTV / Surveillance')"
+                  class="w-full py-2.5 px-4 rounded-xl bg-lsse-surface hover:bg-lsse-primary/20 text-lsse-accent border border-lsse-border hover:border-lsse-accent font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+            <span>Discuss Your Requirement</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- PRODUCT 02 — ENTERPRISE NETWORK SYSTEMS -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group product-card" data-category="network">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-lsse-accent px-2.5 py-1 rounded bg-lsse-surface border border-lsse-accent/30">
+                PRODUCT 02
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-network-wired text-base"></i>
+              </div>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-lsse-accent transition-colors">
+              Enterprise Network Systems
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-5">
+              High-throughput data backbone, structured cabling racks, seamless mesh coverage, and point-to-point wireless bridges.
+            </p>
+
+            <div class="border-t border-lsse-border/50 pt-4 mb-6">
+              <div class="text-[11px] font-mono text-lsse-accent font-semibold uppercase mb-2.5">Included Infrastructure:</div>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-lsse-white">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Managed Mesh Wi-Fi</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Rack & Patch Panels</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Managed Switches</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> PoE Switches (PoE/PoE+)</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Long-Range P2P Wireless Bridges</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Enterprise Routers</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Smart Gigabit Switches</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Enterprise LAN/WAN Setup</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" 
+                  onclick="selectServiceAndScroll('Networking')"
+                  class="w-full py-2.5 px-4 rounded-xl bg-lsse-surface hover:bg-lsse-primary/20 text-lsse-accent border border-lsse-border hover:border-lsse-accent font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+            <span>Discuss Your Requirement</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- PRODUCT 03 — BIOMETRIC & ACCESS CONTROL -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group product-card" data-category="biometric">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-lsse-accent px-2.5 py-1 rounded bg-lsse-surface border border-lsse-accent/30">
+                PRODUCT 03
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-fingerprint text-base"></i>
+              </div>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-lsse-accent transition-colors">
+              Biometric & Access Control
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-5">
+              Strict access governance, contactless AI facial entry, time-attendance sync, and automated barrier controllers.
+            </p>
+
+            <div class="border-t border-lsse-border/50 pt-4 mb-6">
+              <div class="text-[11px] font-mono text-lsse-accent font-semibold uppercase mb-2.5">Access Hardware Suite:</div>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-lsse-white">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Optical Fingerprint</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Capacitive Fingerprint</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> AI Face Recognition Terminals</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Multi-Door Access Controllers</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Smart Turnstiles</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> RFID / NFC Systems</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" 
+                  onclick="selectServiceAndScroll('Biometrics')"
+                  class="w-full py-2.5 px-4 rounded-xl bg-lsse-surface hover:bg-lsse-primary/20 text-lsse-accent border border-lsse-border hover:border-lsse-accent font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+            <span>Discuss Your Requirement</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- PRODUCT 04 — ADVANCED ALARM SYSTEMS -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group product-card" data-category="alarms">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-amber-400 px-2.5 py-1 rounded bg-lsse-surface border border-amber-400/30">
+                PRODUCT 04
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-triangle-exclamation text-base"></i>
+              </div>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">
+              Advanced Alarm Systems
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-5">
+              Active perimeter security, instant GSM intrusion alerts, smoke & thermal protection, and high-decibel hooters.
+            </p>
+
+            <div class="border-t border-lsse-border/50 pt-4 mb-6">
+              <div class="text-[11px] font-mono text-amber-400 font-semibold uppercase mb-2.5">Detection & Trigger Sensors:</div>
+              <ul class="grid grid-cols-2 gap-2 text-xs text-lsse-white">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> PIR Motion Sensors</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Magnetic Door Contacts</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Shutter Sensors</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Vibration Detectors</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Smoke Sensors</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Heat Sensors</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> 4G / GSM Auto Dialers</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Wi-Fi Alarm Systems</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-amber-400 text-[10px]"></i> Alarm Hooters</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" 
+                  onclick="selectServiceAndScroll('Alarm Systems')"
+                  class="w-full py-2.5 px-4 rounded-xl bg-lsse-surface hover:bg-amber-500/20 text-amber-400 border border-lsse-border hover:border-amber-400 font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+            <span>Discuss Your Requirement</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- PRODUCT 05 — SMART HOME AUTOMATION -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between group product-card" data-category="automation">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-lsse-accent px-2.5 py-1 rounded bg-lsse-surface border border-lsse-accent/30">
+                PRODUCT 05
+              </span>
+              <div class="w-10 h-10 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-house-signal text-base"></i>
+              </div>
+            </div>
+            
+            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-lsse-accent transition-colors">
+              Smart Home Automation
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-5">
+              Retrofit modules behind existing wall switchboards. Control lighting, AC, curtains, and scenes via smartphone or voice.
+            </p>
+
+            <div class="border-t border-lsse-border/50 pt-4 mb-6">
+              <div class="text-[11px] font-mono text-lsse-accent font-semibold uppercase mb-2.5">Smart Automation Features:</div>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-lsse-white">
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Retrofit Smart Modules (Zero Wall Damage)</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Smart Lighting Control</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> AC Automation & IR Blaster</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Scene Automation (Day/Night)</li>
+                <li class="flex items-center gap-1.5 col-span-2"><i class="fa-solid fa-check text-emerald-400 text-[10px]"></i> Centralized Mobile & Touch Controls</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" 
+                  onclick="selectServiceAndScroll('Smart Automation')"
+                  class="w-full py-2.5 px-4 rounded-xl bg-lsse-surface hover:bg-lsse-primary/20 text-lsse-accent border border-lsse-border hover:border-lsse-accent font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+            <span>Discuss Your Requirement</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- EXPERIENCE STORE CARD HIGHLIGHT (Bonus 6th grid slot) -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-2 border-dashed border-lsse-accent/40 bg-gradient-to-br from-lsse-surface/90 to-[#0c162c]">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="font-mono text-xs font-bold text-emerald-400 px-2.5 py-1 rounded bg-emerald-500/10 border border-emerald-500/20">
+                LIVE DEMO AVAILABLE
+              </span>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">
+              Old Gajuwaka Experience Store
+            </h3>
+            <p class="text-xs text-lsse-muted leading-relaxed mb-4">
+              Compare camera optics, test PTZ zoom, touch biometric scanners, and demo smart lighting in real-time before finalizing your quote.
+            </p>
+            <div class="p-3 rounded-lg bg-lsse-bg/80 border border-lsse-border text-xs text-lsse-white mb-4">
+              <div class="font-medium text-lsse-accent mb-1"><i class="fa-solid fa-location-dot mr-1"></i> Visit Us:</div>
+              # 8-11-25, 1st Floor, Jogavanipalem, Beside Bajaj Showroom, Old Gajuwaka, Vizag
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://g.co/kgs/1G5VpL" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-3 rounded-xl bg-lsse-primary hover:bg-sky-500 text-white font-semibold text-xs text-center transition-all">
+              Get Directions
+            </a>
+            <a href="#store" class="py-2.5 px-3 rounded-xl bg-lsse-surface hover:bg-lsse-surfaceHover border border-lsse-border text-xs text-lsse-white text-center font-medium transition-all">
+              Learn More
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INDUSTRIES & VERTICALS -->
+  <section class="py-20 bg-[#080e1a] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-surface border border-lsse-border text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          DEPLOYMENT SCOPE
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Engineered for Every Operational Environment
+        </h2>
+        <p class="text-lsse-muted text-sm mt-3">
+          LSSE delivers tailored architectural security and networking across key commercial, residential, and institutional facilities in Visakhapatnam.
+        </p>
+      </div>
+
+      <!-- 9 Concise Icon-based Cards -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-4 lg:gap-6">
+        
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-house-chimney text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Homes & Apartments</h3>
+            <p class="text-xs text-lsse-muted mt-1">Smart locks, video doorbells, discreet Wi-Fi cameras & perimeter sensors.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-briefcase text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Offices & Workspaces</h3>
+            <p class="text-xs text-lsse-muted mt-1">Biometric attendance, access controllers, PoE IP cameras & structured racks.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-shop text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Retail Stores & Showrooms</h3>
+            <p class="text-xs text-lsse-muted mt-1">Cash counter HD surveillance, customer footfall monitoring & night shutter alarms.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-warehouse text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Warehouses & Logistics</h3>
+            <p class="text-xs text-lsse-muted mt-1">Long-range PTZ cameras, loading dock coverage, outdoor wireless P2P bridges.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-industry text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Industrial Facilities</h3>
+            <p class="text-xs text-lsse-muted mt-1">Heavy-duty weather-proof housings, fiber optic backbone & multi-gate security.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-graduation-cap text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Educational Institutions</h3>
+            <p class="text-xs text-lsse-muted mt-1">Campus wide high-density Wi-Fi, classroom camera surveillance & visitor tracking.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-dumbbell text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Gyms & Fitness Centers</h3>
+            <p class="text-xs text-lsse-muted mt-1">RFID turnstiles, member access management & high-traffic locker room perimeter protection.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-square-parking text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Parking Facilities</h3>
+            <p class="text-xs text-lsse-muted mt-1">Automated boom barriers, ANPR license plate recognition cameras & entry/exit logs.</p>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex items-start gap-4">
+          <div class="w-10 h-10 rounded-lg bg-lsse-primary/20 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent shrink-0">
+            <i class="fa-solid fa-building text-base"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-white text-sm">Commercial Buildings</h3>
+            <p class="text-xs text-lsse-muted mt-1">Integrated multi-tenant security, lift camera monitoring & centralized command console.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ENTERPRISE SERVICES & COMMISSIONING MATRIX -->
+  <section id="services" class="py-20 lg:py-28 bg-tech-grid border-b border-lsse-border/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-primary/20 border border-lsse-accent/30 text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          ENGINEERING STANDARDS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Enterprise Services & Commissioning Matrix
+        </h2>
+        <p class="text-lsse-muted text-base mt-2">
+          Professional technical execution sets LSSE apart. We eliminate messy cabling, signal attenuation, storage bottlenecks, and dead zones.
+        </p>
+      </div>
+
+      <!-- 2 Detailed Commissioning Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- CARD 1: SURVEILLANCE COMMISSIONING & TROUBLESHOOTING -->
+        <div class="glass-card rounded-2xl p-8 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-6 border-b border-lsse-border/50 mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent text-xl">
+                  <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-white">Surveillance Commissioning</h3>
+                  <span class="text-xs font-mono text-lsse-accent">Troubleshooting & Health Audit</span>
+                </div>
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-lsse-surface border border-lsse-borderDark text-emerald-400">
+                CERTIFIED PROTOCOL
+              </span>
+            </div>
+
+            <p class="text-sm text-lsse-muted leading-relaxed mb-6">
+              Our commissioning engineers ensure your surveillance system performs flawlessly under all lighting conditions, with zero dropped frames and rock-solid network persistence.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-check-double text-lsse-accent mr-1.5"></i>Cable Dressing</div>
+                <div class="text-lsse-muted text-[11px]">Structured channel conduits & labeled patch cords.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-hard-drive text-lsse-accent mr-1.5"></i>DVR/NVR Configuration</div>
+                <div class="text-lsse-muted text-[11px]">H.265+ compression, motion triggers & RAID settings.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-calculator text-lsse-accent mr-1.5"></i>Storage Calculation</div>
+                <div class="text-lsse-muted text-[11px]">Accurate bitrate & hard drive retention forecasting.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-crosshairs text-lsse-accent mr-1.5"></i>Camera Positioning</div>
+                <div class="text-lsse-muted text-[11px]">Elimination of blind spots and glare angle tuning.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-mobile-screen text-lsse-accent mr-1.5"></i>Remote Mobile Viewing</div>
+                <div class="text-lsse-muted text-[11px]">Secure P2P app integration on Android/iOS devices.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-heart-pulse text-lsse-accent mr-1.5"></i>System Health Checks</div>
+                <div class="text-lsse-muted text-[11px]">Power supply stability & recording playback tests.</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#quote" 
+             onclick="selectServiceAndScroll('CCTV / Surveillance')"
+             class="w-full py-3.5 px-6 rounded-xl font-bold text-xs text-white bg-lsse-primary hover:bg-sky-500 border border-sky-400/40 text-center transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+            <span>Audit My CCTV System</span>
+          </a>
+        </div>
+
+        <!-- CARD 2: MANAGED NETWORK ENGINEERING -->
+        <div class="glass-card rounded-2xl p-8 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-6 border-b border-lsse-border/50 mb-6">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent text-xl">
+                  <i class="fa-solid fa-diagram-project"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-white">Managed Network Engineering</h3>
+                  <span class="text-xs font-mono text-lsse-accent">Infrastructure Optimization</span>
+                </div>
+              </div>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-lsse-surface border border-lsse-borderDark text-lsse-accent">
+                ENTERPRISE GRADE
+              </span>
+            </div>
+
+            <p class="text-sm text-lsse-muted leading-relaxed mb-6">
+              High-bandwidth network topology planning, PoE load balancing, and reliable wireless coverage for commercial offices and residential estates.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-sitemap text-lsse-accent mr-1.5"></i>VLAN Configuration</div>
+                <div class="text-lsse-muted text-[11px]">Network segmentation separating CCTV from office data.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-bolt text-lsse-accent mr-1.5"></i>PoE Power Budgeting</div>
+                <div class="text-lsse-muted text-[11px]">Wattage allocation preventing switch overloads.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-gauge-high text-lsse-accent mr-1.5"></i>Speed Optimization</div>
+                <div class="text-lsse-muted text-[11px]">Latency tuning & Quality of Service (QoS) priorities.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-wifi text-lsse-accent mr-1.5"></i>Wi-Fi Optimization</div>
+                <div class="text-lsse-muted text-[11px]">Frequency channel mapping & seamless handoffs.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-tower-broadcast text-lsse-accent mr-1.5"></i>Wireless Bridge Setup</div>
+                <div class="text-lsse-muted text-[11px]">Kilometer-range P2P alignment for remote sheds.</div>
+              </div>
+              <div class="p-3 rounded-lg bg-lsse-bg/60 border border-lsse-border/40 text-xs">
+                <div class="font-semibold text-lsse-white mb-1"><i class="fa-solid fa-wrench text-lsse-accent mr-1.5"></i>Network Troubleshooting</div>
+                <div class="text-lsse-muted text-[11px]">Packet loss discovery & cable continuity testing.</div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#quote" 
+             onclick="selectServiceAndScroll('Networking')"
+             class="w-full py-3.5 px-6 rounded-xl font-bold text-xs text-white bg-lsse-primary hover:bg-sky-500 border border-sky-400/40 text-center transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Optimize My Network</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MANAGEMENT SOLUTIONS -->
+  <section class="py-20 bg-[#080e1a] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-surface border border-lsse-border text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          ENTERPRISE INTEGRATIONS
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Management & Access Solutions
+        </h2>
+        <p class="text-lsse-muted text-sm mt-3">
+          Centralize security operations, employee workflows, and perimeter entry with automated management architectures.
+        </p>
+      </div>
+
+      <!-- 6 Solutions Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-building-user"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Office Management System</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              Unified surveillance, restricted floor permissions, conference room booking hardware, and smart energy scheduling.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-door-closed"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Multi-Door Access Control</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              Centralized controller boards managing 2 to 16 doors with interlock functions, anti-passback, and emergency fire release.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-car-side"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Parking & Boom Barrier Management</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              High-speed automatic boom barriers, loop detectors, RFID windshield stickers, and license plate recognition (LPR).
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-address-card"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Visitor Management System</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              Digital check-in tablets, visitor badge printing, host SMS notifications, and photo capture replacing paper logbooks.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-id-badge"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Gym Access Management System</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              Turnstile integration linked to active member packages, preventing unauthorized entries with biometric fingerprint or QR gates.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <div class="glass-card rounded-xl p-6 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-lg bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-cloud-arrow-up"></i>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-2">Cloud Attendance & Payroll</h3>
+            <p class="text-xs text-lsse-muted leading-relaxed">
+              Multi-branch synchronization, real-time clock-in logs, leave tracking, and automated timesheet export to payroll systems.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Biometrics')" class="mt-5 text-xs font-semibold text-lsse-accent hover:underline flex items-center gap-1.5">
+            <span>Explore Solution</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SMART AUTOMATION SERVICES -->
+  <section class="py-20 bg-tech-grid border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-primary/20 border border-lsse-accent/30 text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+            NON-INVASIVE ARCHITECTURE
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight mb-4">
+            Smart Home Retrofitting: Upgrade Without Rewiring
+          </h2>
+          <p class="text-base text-lsse-muted leading-relaxed mb-6">
+            Modernize your existing home or executive office seamlessly. LSSE installs compact micro-modules behind your existing switch plates—<strong class="text-lsse-white">no wall breaking, no repainting, and zero structural disruption</strong> required.
+          </p>
+
+          <div class="space-y-3.5 mb-8 text-sm">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-lsse-accent/20 text-lsse-accent flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-sliders text-xs"></i>
+              </div>
+              <div>
+                <strong class="text-white">Existing-Switch Retrofitting:</strong> Keep your luxury designer switchboards while gaining full app & voice control.
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-lsse-accent/20 text-lsse-accent flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-lightbulb text-xs"></i>
+              </div>
+              <div>
+                <strong class="text-white">Smart Lighting & Dimming:</strong> Schedule mood scenes, presence-based lighting, and dusk-to-dawn exterior automation.
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-lsse-accent/20 text-lsse-accent flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-temperature-arrow-down text-xs"></i>
+              </div>
+              <div>
+                <strong class="text-white">AC Automation & IR Blaster:</strong> Cool your space before you arrive home and optimize energy bills automatically.
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-lsse-accent/20 text-lsse-accent flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-wand-magic-sparkles text-xs"></i>
+              </div>
+              <div>
+                <strong class="text-white">Scene Automation:</strong> One-tap "Good Morning", "Movie Night", or "All Secure" master presets.
+              </div>
+            </div>
+          </div>
+
+          <a href="#store" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-xs text-white bg-lsse-primary hover:bg-sky-500 shadow-lg shadow-lsse-primary/25 border border-sky-400/30 transition-all">
+            <i class="fa-solid fa-eye"></i>
+            <span>Test Smart Switches at Experience Store</span>
+          </a>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 border border-lsse-border relative overflow-hidden">
+            <div class="text-xs font-mono text-lsse-accent uppercase tracking-wider mb-3">Live Scene Simulator</div>
+            <div class="grid grid-cols-2 gap-4 text-xs font-mono mb-6">
+              <div class="p-4 rounded-xl bg-lsse-bg/80 border border-lsse-border">
+                <div class="text-lsse-muted mb-1">LIGHTING STATE</div>
+                <div class="text-emerald-400 font-bold text-sm flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> WARM AMBIENT 40%
+                </div>
+              </div>
+              <div class="p-4 rounded-xl bg-lsse-bg/80 border border-lsse-border">
+                <div class="text-lsse-muted mb-1">CLIMATE CONTROL</div>
+                <div class="text-lsse-accent font-bold text-sm flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-lsse-accent animate-pulse"></span> AC SET: 24°C ECO
+                </div>
+              </div>
+              <div class="p-4 rounded-xl bg-lsse-bg/80 border border-lsse-border">
+                <div class="text-lsse-muted mb-1">SMART CURTAINS</div>
+                <div class="text-lsse-white font-bold text-sm">75% CLOSED</div>
+              </div>
+              <div class="p-4 rounded-xl bg-lsse-bg/80 border border-lsse-border">
+                <div class="text-lsse-muted mb-1">SECURITY PERIMETER</div>
+                <div class="text-emerald-400 font-bold text-sm">ARMED (NIGHT MODE)</div>
+              </div>
+            </div>
+            <div class="p-4 rounded-xl bg-lsse-surface border border-lsse-border/80 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-mobile-screen-button text-lsse-accent text-xl"></i>
+                <div class="text-xs">
+                  <div class="font-bold text-white">Centralized App Control</div>
+                  <div class="text-lsse-muted">Compatible with iOS, Android & Voice</div>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-lsse-primary/20 text-lsse-accent text-[11px] font-mono font-semibold">100% RETROFIT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ALARM SERVICES -->
+  <section class="py-20 bg-[#080e1a] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-amber-500/20 border border-amber-400/30 text-amber-400 text-xs font-mono font-semibold uppercase mb-3">
+            <i class="fa-solid fa-shield-halved"></i> PERIMETER AUDITING
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Technical Intrusion & Life Safety Alarm Services
+          </h2>
+          <p class="text-lsse-muted text-sm mt-2 max-w-2xl">
+            Rigorous sensor verification, latency-free GSM auto-dialers, and high-decibel hooter testing protecting premises against forced entry and hazards.
+          </p>
+        </div>
+
+        <a href="#quote" onclick="selectServiceAndScroll('Alarm Systems')" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 text-amber-300 font-semibold text-xs transition-all shrink-0">
+          <i class="fa-solid fa-bell"></i>
+          <span>Schedule Alarm System Inspection</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="p-4 rounded-xl bg-lsse-surface/70 border border-lsse-border">
+          <i class="fa-solid fa-person-walking text-amber-400 text-lg mb-2"></i>
+          <h3 class="text-sm font-bold text-white mb-1">PIR Motion Testing</h3>
+          <p class="text-[11px] text-lsse-muted">Pet-immune sensitivity calibration to prevent false alarms.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-lsse-surface/70 border border-lsse-border">
+          <i class="fa-solid fa-door-open text-amber-400 text-lg mb-2"></i>
+          <h3 class="text-sm font-bold text-white mb-1">Magnetic Door Contacts</h3>
+          <p class="text-[11px] text-lsse-muted">Millimeter-gap threshold checks on all main entrance frames.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-lsse-surface/70 border border-lsse-border">
+          <i class="fa-solid fa-store text-amber-400 text-lg mb-2"></i>
+          <h3 class="text-sm font-bold text-white mb-1">Shutter Sensors</h3>
+          <p class="text-[11px] text-lsse-muted">Heavy armored zinc sensors for commercial rolling shutters.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-lsse-surface/70 border border-lsse-border">
+          <i class="fa-solid fa-fire text-amber-400 text-lg mb-2"></i>
+          <h3 class="text-sm font-bold text-white mb-1">Smoke & Heat Sensors</h3>
+          <p class="text-[11px] text-lsse-muted">Optical chamber checks for swift early fire and smoke warning.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE STORE SECTION -->
+  <section id="store" class="py-20 lg:py-28 bg-tech-grid relative border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Store Description -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono font-semibold uppercase mb-3">
+            <i class="fa-solid fa-store"></i> PHYSICAL DEMO FACILITY
+          </div>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
+            Experience Security Before You Buy
+          </h2>
+          <div class="text-lg font-bold text-lsse-accent mb-4">
+            Old Gajuwaka Experience Store
+          </div>
+          <p class="text-base text-lsse-muted leading-relaxed mb-6">
+            Don't gamble on camera resolution or smart home compatibility from a catalogue. Visit our physical Experience Store in Old Gajuwaka to evaluate and test our complete technology lineup under live operating conditions.
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 mb-8 text-xs text-lsse-white">
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-video text-lsse-accent"></i>
+              <span>Live CCTV Feeds</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-magnifying-glass text-lsse-accent"></i>
+              <span>Camera Quality Comparison</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-arrows-up-down-left-right text-lsse-accent"></i>
+              <span>PTZ 360° Operation</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-fingerprint text-lsse-accent"></i>
+              <span>Biometric Response Speed</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-lock text-lsse-accent"></i>
+              <span>Digital Smart Locks</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-bell text-lsse-accent"></i>
+              <span>Perimeter Alarm Systems</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-lightbulb text-lsse-accent"></i>
+              <span>Smart Retrofit Switches</span>
+            </div>
+            <div class="p-3 rounded-xl bg-lsse-surface/80 border border-lsse-border flex items-center gap-2.5">
+              <i class="fa-solid fa-network-wired text-lsse-accent"></i>
+              <span>Network Racks & Switches</span>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="https://g.co/kgs/1G5VpL" 
+               target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-bold text-xs text-white bg-lsse-primary hover:bg-sky-500 shadow-xl shadow-lsse-primary/25 border border-sky-400/30 transition-all">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Get Directions on Google Maps</span>
+            </a>
+            
+            <a href="#quote" 
+               onclick="selectServiceAndScroll('Site Survey / Consultation')"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-bold text-xs text-lsse-white bg-lsse-surface hover:bg-lsse-surfaceHover border border-lsse-border transition-all">
+              <i class="fa-solid fa-calendar-check text-lsse-accent"></i>
+              <span>Book a Free Live Demo</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Store Address Card -->
+        <div class="lg:col-span-6">
+          <div class="glass-card rounded-2xl p-8 border border-lsse-border shadow-2xl relative">
+            <div class="flex items-center justify-between pb-6 border-b border-lsse-border/60 mb-6">
+              <div>
+                <div class="text-xs font-mono text-lsse-accent uppercase">VISIT OUR EXPERIENCE STORE</div>
+                <h3 class="text-xl font-bold text-white mt-1">Laxmi Security Systems & Electricals</h3>
+              </div>
+              <span class="w-12 h-12 rounded-xl bg-lsse-primary/20 border border-lsse-accent/40 flex items-center justify-center text-lsse-accent text-xl">
+                <i class="fa-solid fa-building-circle-check"></i>
+              </span>
+            </div>
+
+            <!-- Address block -->
+            <div class="space-y-4 text-sm text-lsse-white mb-8">
+              <div class="flex items-start gap-3.5">
+                <i class="fa-solid fa-location-dot text-lsse-accent text-base mt-1 shrink-0"></i>
+                <div>
+                  <strong class="text-white block text-sm">Experience Store & Corporate Office:</strong>
+                  <p class="text-lsse-muted text-xs leading-relaxed mt-1">
+                    # 8-11-25, First Floor, Jogavanipalem, Beside Bajaj Showroom, Old Gajuwaka, Visakhapatnam, Andhra Pradesh
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <i class="fa-solid fa-phone text-lsse-accent text-base mt-1 shrink-0"></i>
+                <div>
+                  <strong class="text-white block text-sm">Customer Helpline & Inquiries:</strong>
+                  <div class="flex flex-wrap items-center gap-3 mt-1 text-xs">
+                    <a href="tel:+919885651904" class="text-lsse-accent font-semibold hover:underline">+91 9885651904</a>
+                    <span>•</span>
+                    <a href="tel:+919642491920" class="text-lsse-white font-semibold hover:underline">+91 9642491920</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <i class="fa-solid fa-id-card text-lsse-accent text-base mt-1 shrink-0"></i>
+                <div>
+                  <strong class="text-white block text-sm">Tax & Regulatory Compliance:</strong>
+                  <div class="text-xs font-mono text-emerald-400 mt-0.5">GSTIN: 37ATAPT4744M1Z4</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Store Action Links -->
+            <div class="pt-6 border-t border-lsse-border/60 flex flex-col sm:flex-row gap-3">
+              <a href="https://g.co/kgs/1G5VpL" 
+                 target="_blank" rel="noopener noreferrer"
+                 class="flex-1 py-3 px-4 rounded-xl bg-lsse-primary hover:bg-sky-500 text-white font-bold text-xs text-center transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <span>Open in Google Maps</span>
+              </a>
+              <a href="tel:+919885651904" 
+                 class="flex-1 py-3 px-4 rounded-xl bg-lsse-surface hover:bg-lsse-surfaceHover border border-lsse-border text-lsse-white font-semibold text-xs text-center transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-phone"></i>
+                <span>Call Before Visit</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CUSTOMER TESTIMONIALS (Authentic Unedited Feedback) -->
+  <section class="py-20 bg-[#080e1a] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-surface border border-lsse-border text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          VERIFIED CUSTOMER FEEDBACK
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          What Visakhapatnam Says About LSSE
+        </h2>
+        <p class="text-lsse-muted text-sm mt-3">
+          Real feedback from local residents, commercial offices, and facility managers who trust Laxmi Security Systems & Electricals.
+        </p>
+      </div>
+
+      <!-- Testimonials Grid (8 Authentic Quotes) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        
+        <!-- 1. Sashrika Sharma -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Very reliable place for CCTV installation, the team is quick and helps with complete installation. They also explain the available options clearly fitting different requirements and budgets. Highly recommended."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              SS
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Sashrika Sharma</div>
+              <div class="text-[10px] text-lsse-muted">CCTV Installation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Neeraja Kimmi -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Really awesome quality, responsible and reliable service in an affordable budget. Thank you very much for being a reason for happiness. Wish all the success ahead!"
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              NK
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Neeraja Kimmi</div>
+              <div class="text-[10px] text-lsse-muted">Reliable Service</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Swaroop Chandra Akula -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Very good and satisfied service! They were very patient and explained everything clearly. The results are very satisfying. I’d suggest their services to anyone looking for a CCTV installation."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              SA
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Swaroop Chandra Akula</div>
+              <div class="text-[10px] text-lsse-muted">Satisfied Service</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. R S N Murthy -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Best of the best quality and service by the team, timely response, and better suggestions from them."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              RM
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">R S N Murthy</div>
+              <div class="text-[10px] text-lsse-muted">Timely Response</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Anil Kumar Reddy Kamireddy -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "They provided excellent service with a polite response. Thanks for the quick installation."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              AK
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Anil Kumar Reddy Kamireddy</div>
+              <div class="text-[10px] text-lsse-muted">Quick Installation</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Mohan Chadaram -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Best work, highly knowledgeable team, and fast response."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              MC
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Mohan Chadaram</div>
+              <div class="text-[10px] text-lsse-muted">Knowledgeable Team</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Yuvasankar Pamala -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Best service with customizable price."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              YP
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Yuvasankar Pamala</div>
+              <div class="text-[10px] text-lsse-muted">Customizable Price</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Raj Kumar -->
+        <div class="glass-card rounded-xl p-5 border border-lsse-border flex flex-col justify-between">
+          <div>
+            <i class="fa-solid fa-quote-left text-lsse-accent text-lg mb-3 block opacity-60"></i>
+            <p class="text-xs text-lsse-white leading-relaxed italic mb-4">
+              "Good response, polite, and skilled service."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-lsse-border/40 flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-full bg-lsse-primary/30 border border-lsse-accent/40 flex items-center justify-center font-bold text-xs text-lsse-accent">
+              RK
+            </div>
+            <div>
+              <div class="font-bold text-white text-xs">Raj Kumar</div>
+              <div class="text-[10px] text-lsse-muted">Skilled Service</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="py-8 bg-[#0b1325] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-lsse-muted font-medium">
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-certificate text-lsse-accent"></i> GST Registered (37ATAPT4744M1Z4)
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-screwdriver-wrench text-lsse-accent"></i> Professional Installation
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-clipboard-check text-lsse-accent"></i> Site Survey Available
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-city text-lsse-accent"></i> Residential & Commercial
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-headset text-lsse-accent"></i> Technical Support
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-store text-lsse-accent"></i> Experience Store in Gajuwaka
+        </span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-2 text-lsse-white">
+          <i class="fa-solid fa-sliders text-lsse-accent"></i> Customizable Solutions
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE CALCULATOR, DYNAMIC ESTIMATOR & INQUIRY FORM -->
+  <section id="quote" class="py-20 lg:py-28 bg-tech-grid relative border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-primary/20 border border-lsse-accent/30 text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          INSTANT REQUIREMENT CAPTURE
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Tell Us What You Need
+        </h2>
+        <p class="text-lsse-muted text-base mt-2">
+          Configure your service requirements below for an indicative project scope, then connect directly with our Visakhapatnam technical team.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        
+        <!-- Left: Interactive Estimator Controls -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 border border-lsse-border">
+            <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-list-check text-lsse-accent"></i>
+              <span>Select Required Services</span>
+            </h3>
+
+            <!-- Service Checkboxes -->
+            <div class="space-y-3 mb-6" id="service-selector-group">
+              <label class="flex items-center justify-between p-3.5 rounded-xl bg-lsse-bg/80 border border-lsse-border hover:border-lsse-accent/60 cursor-pointer transition-all">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" name="service-cb" value="cctv" checked class="w-4 h-4 rounded text-lsse-primary bg-lsse-surface border-lsse-border focus:ring-lsse-accent" />
+                  <div>
+                    <span class="text-sm font-semibold text-white block">CCTV / Surveillance</span>
+                    <span class="text-[11px] text-lsse-muted">HD analog, IP, 4G, DVR/NVR & PTZ</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-video text-lsse-accent text-sm"></i>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-xl bg-lsse-bg/80 border border-lsse-border hover:border-lsse-accent/60 cursor-pointer transition-all">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" name="service-cb" value="networking" class="w-4 h-4 rounded text-lsse-primary bg-lsse-surface border-lsse-border focus:ring-lsse-accent" />
+                  <div>
+                    <span class="text-sm font-semibold text-white block">Enterprise Networking</span>
+                    <span class="text-[11px] text-lsse-muted">Mesh Wi-Fi, PoE switches, racks & LAN</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-network-wired text-lsse-accent text-sm"></i>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-xl bg-lsse-bg/80 border border-lsse-border hover:border-lsse-accent/60 cursor-pointer transition-all">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" name="service-cb" value="biometrics" class="w-4 h-4 rounded text-lsse-primary bg-lsse-surface border-lsse-border focus:ring-lsse-accent" />
+                  <div>
+                    <span class="text-sm font-semibold text-white block">Biometrics & Access Control</span>
+                    <span class="text-[11px] text-lsse-muted">Fingerprint, facial recognition & smart locks</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-fingerprint text-lsse-accent text-sm"></i>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-xl bg-lsse-bg/80 border border-lsse-border hover:border-lsse-accent/60 cursor-pointer transition-all">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" name="service-cb" value="alarms" class="w-4 h-4 rounded text-lsse-primary bg-lsse-surface border-lsse-border focus:ring-lsse-accent" />
+                  <div>
+                    <span class="text-sm font-semibold text-white block">Advanced Alarm Systems</span>
+                    <span class="text-[11px] text-lsse-muted">PIR motion, shutter sensors, hooters & GSM</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-triangle-exclamation text-amber-400 text-sm"></i>
+              </label>
+
+              <label class="flex items-center justify-between p-3.5 rounded-xl bg-lsse-bg/80 border border-lsse-border hover:border-lsse-accent/60 cursor-pointer transition-all">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" name="service-cb" value="automation" class="w-4 h-4 rounded text-lsse-primary bg-lsse-surface border-lsse-border focus:ring-lsse-accent" />
+                  <div>
+                    <span class="text-sm font-semibold text-white block">Smart Home Automation</span>
+                    <span class="text-[11px] text-lsse-muted">Retrofit modules, lighting & AC controls</span>
+                  </div>
+                </div>
+                <i class="fa-solid fa-house-signal text-lsse-accent text-sm"></i>
+              </label>
+            </div>
+
+            <!-- Configuration Selectors -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+              <div>
+                <label for="est-project-type" class="block text-xs font-semibold text-lsse-white mb-1.5">Project Type</label>
+                <select id="est-project-type" class="w-full px-3.5 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs focus:border-lsse-accent">
+                  <option value="Residential">Residential (Home / Flat)</option>
+                  <option value="Office">Office / Commercial</option>
+                  <option value="Retail">Retail Store / Showroom</option>
+                  <option value="Industrial">Industrial / Warehouse</option>
+                  <option value="Other">Other Facility</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="est-scale" class="block text-xs font-semibold text-lsse-white mb-1.5">Site Scale</label>
+                <select id="est-scale" class="w-full px-3.5 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs focus:border-lsse-accent">
+                  <option value="Standard">Standard (Up to 4 Cameras / Points)</option>
+                  <option value="Medium">Medium (5 - 8 Cameras / Points)</option>
+                  <option value="Enterprise">Enterprise (9+ Cameras / Multi-Floor)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Dynamic Estimator Box -->
+            <div class="p-5 rounded-xl bg-gradient-to-br from-[#0B1120] to-[#121c32] border border-lsse-accent/40 shadow-inner">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-mono font-semibold text-lsse-accent uppercase">
+                  Estimated Project Scope
+                </span>
+                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-lsse-surface text-lsse-muted">
+                  FRONT-END ESTIMATE
+                </span>
+              </div>
+
+              <div class="text-lg sm:text-xl font-bold text-white mb-1" id="est-scope-output">
+                CCTV Surveillance (Standard Package)
+              </div>
+
+              <div class="text-xs text-lsse-accent font-mono mb-3" id="est-range-output">
+                Indicative Budget Range: ₹12,000 – ₹24,000 (Indicative Demo)
+              </div>
+
+              <div class="p-3 rounded-lg bg-lsse-surface/60 border border-lsse-border/40 text-[11px] text-lsse-muted leading-relaxed">
+                <strong class="text-amber-400">Notice:</strong> Indicative estimate only — final pricing depends on site survey, equipment selection, installation complexity, and project requirements.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Official Inquiry Form -->
+        <div class="lg:col-span-6">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 border border-lsse-border shadow-2xl">
+            <div class="flex items-center justify-between pb-4 border-b border-lsse-border/60 mb-6">
+              <div>
+                <h3 class="text-xl font-bold text-white">Direct Project Inquiry</h3>
+                <p class="text-xs text-lsse-muted mt-0.5">Visakhapatnam On-Site Technical Team</p>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-lsse-primary/20 text-lsse-accent text-[11px] font-mono font-semibold">
+                FAST RESPONSE
+              </span>
+            </div>
+
+            <!-- Form -->
+            <form id="inquiry-form" action="https://formspree.io/f/xovaazev" method="POST" class="space-y-6">
+              <input type="hidden" name="_subject" value="New Direct Project Inquiry - LSSE" />
+              <input type="hidden" name="estimated_scope" id="form-hidden-scope" value="" />
+              
+              <!-- Full Name -->
+              <div>
+                <label for="form-name" class="block text-xs font-semibold text-lsse-white mb-1">
+                  Full Name <span class="text-red-400">*</span>
+                </label>
+                <input type="text" id="form-name" name="name" required placeholder="e.g. Rajesh Sharma" 
+                       class="w-full px-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs placeholder:text-lsse-muted/60 focus:border-lsse-accent transition-colors"
+                       aria-describedby="err-name" />
+                <div id="err-name" class="text-[11px] text-red-400 mt-1 hidden" role="alert">
+                  Please enter your full name (at least 3 characters).
+                </div>
+              </div>
+
+              <!-- Mobile Number -->
+              <div>
+                <label for="form-phone" class="block text-xs font-semibold text-lsse-white mb-1">
+                  Mobile Number <span class="text-red-400">*</span>
+                </label>
+                <div class="relative">
+                  <span class="absolute left-3.5 top-2.5 text-xs text-lsse-muted font-mono">+91</span>
+                  <input type="tel" id="form-phone" name="phone" required placeholder="9885651904" maxlength="10"
+                         class="w-full pl-12 pr-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs placeholder:text-lsse-muted/60 focus:border-lsse-accent font-mono transition-colors"
+                         aria-describedby="err-phone" />
+                </div>
+                <div id="err-phone" class="text-[11px] text-red-400 mt-1 hidden" role="alert">
+                  Please enter a valid 10-digit Indian mobile number (starting with 6-9).
+                </div>
+              </div>
+
+              <!-- Service Requirement Dropdown -->
+              <div>
+                <label for="form-service" class="block text-xs font-semibold text-lsse-white mb-1">
+                  Service Requirement <span class="text-red-400">*</span>
+                </label>
+                <select id="form-service" name="service" required 
+                        class="w-full px-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs focus:border-lsse-accent transition-colors"
+                        aria-describedby="err-service">
+                  <option value="">-- Select Service Requirement --</option>
+                  <option value="CCTV / Surveillance">CCTV / Surveillance</option>
+                  <option value="Networking">Networking</option>
+                  <option value="Biometrics">Biometrics</option>
+                  <option value="Alarm Systems">Alarm Systems</option>
+                  <option value="Smart Automation">Smart Automation</option>
+                  <option value="Multiple Solutions">Multiple Solutions</option>
+                  <option value="Site Survey / Consultation">Site Survey / Consultation</option>
+                </select>
+                <div id="err-service" class="text-[11px] text-red-400 mt-1 hidden" role="alert">
+                  Please select a service requirement.
+                </div>
+              </div>
+
+              <!-- Site Location -->
+              <div>
+                <label for="form-location" class="block text-xs font-semibold text-lsse-white mb-1">
+                  Site Location in Visakhapatnam <span class="text-red-400">*</span>
+                </label>
+                <input type="text" id="form-location" name="location" required placeholder="e.g. Old Gajuwaka / MVP Colony / Auto Nagar" 
+                       class="w-full px-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs placeholder:text-lsse-muted/60 focus:border-lsse-accent transition-colors"
+                       aria-describedby="err-location" />
+                <div id="err-location" class="text-[11px] text-red-400 mt-1 hidden" role="alert">
+                  Please enter your site location.
+                </div>
+              </div>
+
+              <!-- Optional Fields Grid (Email & Project Type) -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-email" class="block text-xs font-semibold text-lsse-white mb-1">
+                    Email Address <span class="text-lsse-muted font-normal">(Optional)</span>
+                  </label>
+                  <input type="email" id="form-email" name="email" placeholder="name@company.com" 
+                         class="w-full px-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs placeholder:text-lsse-muted/60 focus:border-lsse-accent transition-colors" />
+                </div>
+
+                <div>
+                  <label for="form-project-type" class="block text-xs font-semibold text-lsse-white mb-1">
+                    Project Type <span class="text-lsse-muted font-normal">(Optional)</span>
+                  </label>
+                  <select id="form-project-type" name="project_type" class="w-full px-4 py-2.5 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs focus:border-lsse-accent transition-colors">
+                    <option value="Residential">Residential</option>
+                    <option value="Commercial / Office">Commercial / Office</option>
+                    <option value="Retail Store">Retail Store</option>
+                    <option value="Industrial / Warehouse">Industrial / Warehouse</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Additional Requirements -->
+              <div>
+                <label for="form-notes" class="block text-xs font-semibold text-lsse-white mb-1">
+                  Additional Requirements <span class="text-lsse-muted font-normal">(Optional)</span>
+                </label>
+                <textarea id="form-notes" name="notes" rows="2" placeholder="Specific camera count, remote viewing needs, or preferred site survey date..." 
+                          class="w-full px-4 py-2 rounded-xl bg-lsse-bg border border-lsse-border text-white text-xs placeholder:text-lsse-muted/60 focus:border-lsse-accent transition-colors"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" id="submit-inquiry-btn" 
+                      class="w-full py-3.5 px-6 rounded-xl font-bold text-xs text-white bg-gradient-to-r from-lsse-primary to-sky-600 hover:from-sky-500 hover:to-lsse-primary shadow-xl shadow-lsse-primary/30 border border-sky-400/40 transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Submit Requirement for Review</span>
+              </button>
+
+              <div class="text-[11px] text-center text-lsse-muted pt-1">
+                <i class="fa-solid fa-lock text-lsse-accent text-[10px] mr-1"></i>
+                Your information is held in strict confidence. No spam.
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-20 bg-[#080e1a] border-b border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-lsse-surface border border-lsse-border text-lsse-accent text-xs font-mono font-semibold uppercase mb-3">
+          LOCAL TOUCHPOINT
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Connect With Laxmi Security Systems & Electricals
+        </h2>
+        <p class="text-lsse-muted text-sm mt-3">
+          Reach our Old Gajuwaka team directly via phone, WhatsApp, or in person at our physical Experience Store.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        
+        <!-- Phone Box -->
+        <div class="glass-card rounded-2xl p-6 border border-lsse-border text-center flex flex-col items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2">Direct Phone Contact</h3>
+          <p class="text-xs text-lsse-muted mb-4">Speak directly with our technical consultants.</p>
+          <div class="space-y-1.5 w-full">
+            <a href="tel:+919885651904" class="block py-2 rounded-lg bg-lsse-bg border border-lsse-border text-xs font-mono font-bold text-lsse-accent hover:border-lsse-accent transition-colors">
+              +91 9885651904
+            </a>
+            <a href="tel:+919642491920" class="block py-2 rounded-lg bg-lsse-bg border border-lsse-border text-xs font-mono font-bold text-lsse-white hover:border-lsse-accent transition-colors">
+              +91 9642491920
+            </a>
+          </div>
+        </div>
+
+        <!-- Experience Store Box -->
+        <div class="glass-card rounded-2xl p-6 border border-lsse-border text-center flex flex-col items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-lsse-primary/20 text-lsse-accent flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2">Experience Store & Office</h3>
+          <p class="text-xs text-lsse-muted mb-4 leading-relaxed">
+            # 8-11-25, 1st Floor, Jogavanipalem, Beside Bajaj Showroom, Old Gajuwaka, Visakhapatnam.
+          </p>
+          <a href="https://g.co/kgs/1G5VpL" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-lg bg-lsse-primary hover:bg-sky-500 text-xs font-bold text-white transition-all">
+            Get Directions
+          </a>
+        </div>
+
+        <!-- WhatsApp & Site Survey Box -->
+        <div class="glass-card rounded-2xl p-6 border border-lsse-border text-center flex flex-col items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
+            <i class="fa-brands fa-whatsapp"></i>
+          </div>
+          <h3 class="text-base font-bold text-white mb-2">Instant WhatsApp Consultation</h3>
+          <p class="text-xs text-lsse-muted mb-4">Share site photos, floorplans, or arrange a survey.</p>
+          <div class="space-y-1.5 w-full">
+            <a href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20would%20like%20to%20discuss%20a%20security%20requirement." 
+               target="_blank" rel="noopener noreferrer"
+               class="block py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white transition-all">
+              Chat on WhatsApp
+            </a>
+            <a href="#quote" onclick="selectServiceAndScroll('Site Survey / Consultation')" class="block py-2 rounded-lg bg-lsse-surface hover:bg-lsse-surfaceHover border border-lsse-border text-xs font-semibold text-lsse-white transition-all">
+              Request Site Survey
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GSTIN & Official Registration Strip -->
+      <div class="p-4 rounded-xl bg-lsse-surface/60 border border-lsse-border flex flex-wrap items-center justify-between gap-4 text-xs">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-file-shield text-lsse-accent text-base"></i>
+          <span class="text-lsse-muted">Official GSTIN Registration:</span>
+          <span class="font-mono font-bold text-lsse-white">37ATAPT4744M1Z4</span>
+        </div>
+        <div class="flex items-center gap-4 text-lsse-muted">
+          <span>Enterprise Billing</span>
+          <span>•</span>
+          <span>B2B Input Tax Credit Available</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ENTERPRISE FOOTER -->
+  <footer class="bg-[#050914] text-lsse-muted text-xs pt-16 pb-12 border-t border-lsse-border/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-lsse-border/30">
+        
+        <!-- Col 1: LSSE Overview -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-lsse-primary to-[#0f172a] border border-lsse-accent/40 flex items-center justify-center">
+              <i class="fa-solid fa-shield-halved text-lsse-accent text-sm"></i>
+            </div>
+            <div>
+              <span class="text-base font-extrabold text-white tracking-wider">LSSE</span>
+              <span class="text-[10px] block text-lsse-muted">Laxmi Security Systems & Electricals</span>
+            </div>
+          </div>
+
+          <p class="text-xs text-lsse-muted leading-relaxed max-w-sm">
+            Smart Surveillance, Enterprise Networks & Intelligent Automation Solutions. Providing certified installation, commissioning, and support across Visakhapatnam.
+          </p>
+
+          <div class="text-[11px] font-mono text-lsse-white">
+            GSTIN: <span class="text-lsse-accent">37ATAPT4744M1Z4</span>
+          </div>
+
+          <!-- Social Channels -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://youtube.com/@laxmisecuritysystemselectr3663?feature=shared" target="_blank" rel="noopener noreferrer" 
+               class="w-8 h-8 rounded-lg bg-lsse-surface border border-lsse-border flex items-center justify-center text-lsse-white hover:text-red-400 hover:border-red-400 transition-colors" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+            <a href="https://www.instagram.com/laxmi_secure.syms" target="_blank" rel="noopener noreferrer" 
+               class="w-8 h-8 rounded-lg bg-lsse-surface border border-lsse-border flex items-center justify-center text-lsse-white hover:text-pink-400 hover:border-pink-400 transition-colors" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://twitter.com/LSE_Laxmi" target="_blank" rel="noopener noreferrer" 
+               class="w-8 h-8 rounded-lg bg-lsse-surface border border-lsse-border flex items-center justify-center text-lsse-white hover:text-lsse-accent hover:border-lsse-accent transition-colors" aria-label="X Twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://www.facebook.com/Laxmi-security-systams-Electricals-103886415111751" target="_blank" rel="noopener noreferrer" 
+               class="w-8 h-8 rounded-lg bg-lsse-surface border border-lsse-border flex items-center justify-center text-lsse-white hover:text-blue-400 hover:border-blue-400 transition-colors" aria-label="Facebook">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Solutions -->
+        <div class="space-y-3">
+          <div class="text-xs font-bold text-white uppercase tracking-wider font-mono">Solutions</div>
+          <ul class="space-y-2">
+            <li><a href="#products" class="hover:text-lsse-accent transition-colors">CCTV Surveillance</a></li>
+            <li><a href="#products" class="hover:text-lsse-accent transition-colors">Enterprise Networking</a></li>
+            <li><a href="#products" class="hover:text-lsse-accent transition-colors">Access Control & Biometrics</a></li>
+            <li><a href="#products" class="hover:text-lsse-accent transition-colors">Intruder Alarm Systems</a></li>
+            <li><a href="#products" class="hover:text-lsse-accent transition-colors">Smart Home Automation</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div class="space-y-3">
+          <div class="text-xs font-bold text-white uppercase tracking-wider font-mono">Services</div>
+          <ul class="space-y-2">
+            <li><a href="#services" class="hover:text-lsse-accent transition-colors">Installation & Cabling</a></li>
+            <li><a href="#services" class="hover:text-lsse-accent transition-colors">System Commissioning</a></li>
+            <li><a href="#services" class="hover:text-lsse-accent transition-colors">Health Troubleshooting</a></li>
+            <li><a href="#quote" class="hover:text-lsse-accent transition-colors">On-Site Survey</a></li>
+            <li><a href="#services" class="hover:text-lsse-accent transition-colors">System Auditing</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Store -->
+        <div class="space-y-3">
+          <div class="text-xs font-bold text-white uppercase tracking-wider font-mono">Contact</div>
+          <p class="text-lsse-muted leading-relaxed">
+            # 8-11-25, 1st Floor, Jogavanipalem, Beside Bajaj Showroom, Old Gajuwaka, Visakhapatnam.
+          </p>
+          <div class="pt-1">
+            <a href="tel:+919885651904" class="text-lsse-white font-semibold hover:text-lsse-accent block">+91 9885651904</a>
+            <a href="tel:+919642491920" class="text-lsse-white font-semibold hover:text-lsse-accent block mt-0.5">+91 9642491920</a>
+          </div>
+          <a href="https://g.co/kgs/1G5VpL" target="_blank" rel="noopener noreferrer" class="text-xs text-lsse-accent hover:underline inline-flex items-center gap-1">
+            <span>Find on Google Maps</span> <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-lsse-muted">
+        <div>
+          © 2026 Laxmi Security Systems & Electricals. All rights reserved.
+        </div>
+        <div class="flex items-center gap-6">
+          <span>Visakhapatnam, Andhra Pradesh</span>
+          <span>•</span>
+          <a href="#topbar" class="hover:text-lsse-accent transition-colors">Back to top <i class="fa-solid fa-arrow-up text-[9px] ml-1"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTION BUTTONS -->
+  
+  <!-- Floating WhatsApp CTA -->
+  <aside aria-label="Quick Communication Actions">
+    <a href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20would%20like%20to%20discuss%20a%20security%2Fnetworking%2Fautomation%20requirement." 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-2xl shadow-emerald-600/50 border border-emerald-400/40 hover:scale-105 transition-all duration-300 group"
+       id="floating-whatsapp-btn"
+       aria-label="Chat directly on WhatsApp with Laxmi Security Systems">
+      <span class="relative flex h-3 w-3">
+        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-300 opacity-75"></span>
+        <span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+      </span>
+      <i class="fa-brands fa-whatsapp text-lg"></i>
+      <span class="hidden sm:inline font-bold text-xs tracking-wide">WhatsApp LSSE</span>
+    </a>
+
+    <!-- Mobile Floating Call CTA (visible only on small devices) -->
+    <a href="tel:+919885651904" 
+       class="fixed bottom-6 left-6 z-50 sm:hidden flex items-center justify-center w-12 h-12 rounded-full bg-lsse-primary hover:bg-sky-500 text-white shadow-2xl shadow-lsse-primary/50 border border-sky-400/40 transition-all duration-300"
+       id="floating-call-btn"
+       aria-label="Call Laxmi Security Systems helpline directly">
+      <i class="fa-solid fa-phone text-sm"></i>
+    </a>
+  </aside>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div id="success-modal" 
+       class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 opacity-0 pointer-events-none transition-opacity duration-300"
+       role="dialog" 
+       aria-modal="true" 
+       aria-labelledby="modal-title">
+    <div class="glass-card rounded-2xl p-6 sm:p-8 max-w-lg w-full border border-lsse-accent/40 shadow-2xl transform scale-95 transition-transform duration-300" id="modal-container">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between pb-4 border-b border-lsse-border mb-5">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg border border-emerald-500/30">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <div>
+            <h2 id="modal-title" class="text-lg font-bold text-white">Inquiry Dispatched</h2>
+            <div class="text-[11px] text-lsse-muted">Client-Side Confirmation</div>
+          </div>
+        </div>
+        <button type="button" id="close-modal-btn" class="w-8 h-8 rounded-lg bg-lsse-surface text-lsse-muted hover:text-white flex items-center justify-center focus:outline-none" aria-label="Close modal">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="space-y-4 text-xs text-lsse-white mb-6">
+        <p class="text-sm">
+          Thank you, <strong id="modal-name-output" class="text-lsse-accent">Customer</strong>. Your requirement has been captured successfully.
+        </p>
+
+        <!-- Summary list -->
+        <div class="p-4 rounded-xl bg-lsse-bg/80 border border-lsse-border space-y-2 font-mono text-[11px]">
+          <div><span class="text-lsse-muted">Service Requirement:</span> <strong id="modal-service-output" class="text-lsse-white">CCTV / Surveillance</strong></div>
+          <div><span class="text-lsse-muted">Site Location:</span> <strong id="modal-location-output" class="text-lsse-white">Old Gajuwaka</strong></div>
+          <div><span class="text-lsse-muted">Contact Number:</span> <strong id="modal-phone-output" class="text-lsse-accent">+91 9885651904</strong></div>
+          <div><span class="text-lsse-muted">Indicative Scope:</span> <span id="modal-scope-output" class="text-emerald-400">Standard Package</span></div>
+        </div>
+
+        <div class="p-3 rounded-lg bg-lsse-surface/60 border border-lsse-border/40 text-lsse-muted leading-relaxed">
+          <strong class="text-white block mb-0.5">Next step:</strong> Our team will review your requirement and coordinate an on-site consultation or site survey in Visakhapatnam.
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <a href="tel:+919885651904" class="py-2.5 px-3 rounded-xl bg-lsse-primary hover:bg-sky-500 text-white font-bold text-xs text-center transition-all flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-phone text-[10px]"></i>
+          <span>Call LSSE</span>
+        </a>
+        <a id="modal-whatsapp-link" href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20have%20submitted%20my%20inquiry." target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs text-center transition-all flex items-center justify-center gap-1.5">
+          <i class="fa-brands fa-whatsapp text-sm"></i>
+          <span>WhatsApp LSSE</span>
+        </a>
+        <button type="button" id="modal-dismiss-btn" class="py-2.5 px-3 rounded-xl bg-lsse-surface hover:bg-lsse-surfaceHover border border-lsse-border text-lsse-white font-semibold text-xs transition-all">
+          Close
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- VANILLA JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Mobile Menu Drawer Navigation
+      const menuBtn = document.getElementById("mobile-menu-btn");
+      const menuDrawer = document.getElementById("mobile-menu-drawer");
+      const barsIcon = document.getElementById("menu-icon-bars");
+      const closeIcon = document.getElementById("menu-icon-close");
+      const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+      let isMenuOpen = false;
+
+      function toggleMenu(open) {
+        isMenuOpen = (open !== undefined) ? open : !isMenuOpen;
+        menuBtn.setAttribute("aria-expanded", isMenuOpen ? "true" : "false");
+
+        if (isMenuOpen) {
+          menuDrawer.classList.remove("opacity-0", "pointer-events-none", "-translate-y-4");
+          menuDrawer.classList.add("opacity-100", "pointer-events-auto", "translate-y-0");
+          barsIcon.classList.add("hidden");
+          closeIcon.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        } else {
+          menuDrawer.classList.add("opacity-0", "pointer-events-none", "-translate-y-4");
+          menuDrawer.classList.remove("opacity-100", "pointer-events-auto", "translate-y-0");
+          barsIcon.classList.remove("hidden");
+          closeIcon.classList.add("hidden");
+          document.body.style.overflow = "";
+        }
+      }
+
+      menuBtn.addEventListener("click", () => toggleMenu());
+
+      mobileNavLinks.forEach(link => {
+        link.addEventListener("click", () => toggleMenu(false));
+      });
+
+      // Close menu on Escape key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && isMenuOpen) {
+          toggleMenu(false);
+          menuBtn.focus();
+        }
+      });
+
+      // 2. Active State Navigation Highlighter (Intersection Observer)
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      const observerOptions = {
+        root: null,
+        rootMargin: "-20% 0px -70% 0px",
+        threshold: 0
+      };
+
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const currentId = entry.target.getAttribute("id");
+            navLinks.forEach(link => {
+              const href = link.getAttribute("href");
+              if (href === "#" + currentId) {
+                link.classList.add("active");
+              } else {
+                link.classList.remove("active");
+              }
+            });
+          }
+        });
+      }, observerOptions);
+
+      sections.forEach(sec => sectionObserver.observe(sec));
+
+      // 3. Product Vertical Category Filter
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const productCards = document.querySelectorAll(".product-card");
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach(b => {
+            b.classList.remove("active", "bg-lsse-primary", "text-white", "border-lsse-accent");
+            b.classList.add("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+            b.setAttribute("aria-selected", "false");
+          });
+
+          btn.classList.add("active", "bg-lsse-primary", "text-white", "border-lsse-accent");
+          btn.classList.remove("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+          btn.setAttribute("aria-selected", "true");
+
+          const filter = btn.getAttribute("data-filter");
+
+          productCards.forEach(card => {
+            const cardCat = card.getAttribute("data-category");
+            if (filter === "all" || cardCat === filter) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // 4. Dynamic Scope & Indicative Budget Estimator Logic
+      const serviceCheckboxes = document.querySelectorAll('input[name="service-cb"]');
+      const projectTypeSelect = document.getElementById("est-project-type");
+      const scaleSelect = document.getElementById("est-scale");
+      const scopeOutput = document.getElementById("est-scope-output");
+      const rangeOutput = document.getElementById("est-range-output");
+
+      function updateEstimator() {
+        const selected = Array.from(serviceCheckboxes).filter(cb => cb.checked).map(cb => cb.value);
+        const pType = projectTypeSelect.value;
+        const scale = scaleSelect.value;
+
+        if (selected.length === 0) {
+          scopeOutput.textContent = "Select at least one service above";
+          rangeOutput.textContent = "Indicative Range: Select services to calculate";
+          return;
+        }
+
+        // Scope description
+        const serviceNames = [];
+        if (selected.includes("cctv")) serviceNames.push("Surveillance");
+        if (selected.includes("networking")) serviceNames.push("Networking");
+        if (selected.includes("biometrics")) serviceNames.push("Biometrics");
+        if (selected.includes("alarms")) serviceNames.push("Alarm Security");
+        if (selected.includes("automation")) serviceNames.push("Automation");
+
+        scopeOutput.textContent = `${pType} • ${scale} (${serviceNames.join(" + ")})`;
+
+        // Indicative calculation logic
+        let baseMin = 0;
+        let baseMax = 0;
+
+        selected.forEach(s => {
+          if (s === "cctv") { baseMin += 12000; baseMax += 26000; }
+          if (s === "networking") { baseMin += 9000; baseMax += 20000; }
+          if (s === "biometrics") { baseMin += 8500; baseMax += 18000; }
+          if (s === "alarms") { baseMin += 7500; baseMax += 16000; }
+          if (s === "automation") { baseMin += 15000; baseMax += 35000; }
+        });
+
+        // Scale multiplier
+        let multiplier = 1.0;
+        if (scale === "Medium") multiplier = 1.6;
+        if (scale === "Enterprise") multiplier = 2.8;
+
+        const totalMin = Math.round((baseMin * multiplier) / 500) * 500;
+        const totalMax = Math.round((baseMax * multiplier) / 500) * 500;
+
+        rangeOutput.textContent = `Indicative Budget Range: ₹${totalMin.toLocaleString("en-IN")} – ₹${totalMax.toLocaleString("en-IN")} (Indicative Scope)`;
+      }
+
+      serviceCheckboxes.forEach(cb => cb.addEventListener("change", updateEstimator));
+      projectTypeSelect.addEventListener("change", updateEstimator);
+      scaleSelect.addEventListener("change", updateEstimator);
+      updateEstimator();
+
+      // 5. Strict Form Validation & Submission Handling
+      const inquiryForm = document.getElementById("inquiry-form");
+      const inputName = document.getElementById("form-name");
+      const inputPhone = document.getElementById("form-phone");
+      const selectService = document.getElementById("form-service");
+      const inputLocation = document.getElementById("form-location");
+
+      const errName = document.getElementById("err-name");
+      const errPhone = document.getElementById("err-phone");
+      const errService = document.getElementById("err-service");
+      const errLocation = document.getElementById("err-location");
+
+      const indianPhoneRegex = /^[6-9]\d{9}$/;
+
+      function validateField(input, errorElement, condition) {
+        if (!condition) {
+          input.classList.add("border-red-500");
+          input.classList.remove("border-lsse-border", "border-emerald-500");
+          input.setAttribute("aria-invalid", "true");
+          errorElement.classList.remove("hidden");
+          return false;
+        } else {
+          input.classList.remove("border-red-500");
+          input.classList.add("border-emerald-500");
+          input.setAttribute("aria-invalid", "false");
+          errorElement.classList.add("hidden");
+          return true;
+        }
+      }
+
+      // Realtime input validation listeners
+      inputName.addEventListener("input", () => {
+        validateField(inputName, errName, inputName.value.trim().length >= 3);
+      });
+
+      inputPhone.addEventListener("input", () => {
+        // Strip non-digit characters
+        inputPhone.value = inputPhone.value.replace(/\D/g, "");
+        validateField(inputPhone, errPhone, indianPhoneRegex.test(inputPhone.value.trim()));
+      });
+
+      selectService.addEventListener("change", () => {
+        validateField(selectService, errService, selectService.value.trim() !== "");
+      });
+
+      inputLocation.addEventListener("input", () => {
+        validateField(inputLocation, errLocation, inputLocation.value.trim().length >= 2);
+      });
+
+      // 6. Modal Elements
+      const successModal = document.getElementById("success-modal");
+      const modalContainer = document.getElementById("modal-container");
+      const closeModalBtn = document.getElementById("close-modal-btn");
+      const modalDismissBtn = document.getElementById("modal-dismiss-btn");
+      const modalNameOut = document.getElementById("modal-name-output");
+      const modalServiceOut = document.getElementById("modal-service-output");
+      const modalLocationOut = document.getElementById("modal-location-output");
+      const modalPhoneOut = document.getElementById("modal-phone-output");
+      const modalScopeOut = document.getElementById("modal-scope-output");
+      const modalWhatsAppLink = document.getElementById("modal-whatsapp-link");
+
+      function openModal(name, service, location, phone, scope) {
+        modalNameOut.textContent = name;
+        modalServiceOut.textContent = service;
+        modalLocationOut.textContent = location;
+        modalPhoneOut.textContent = "+91 " + phone;
+        modalScopeOut.textContent = scope;
+
+        const encodedMsg = encodeURIComponent(
+          `Hello LSSE, I submitted an inquiry for ${service} at ${location}. Name: ${name}, Phone: ${phone}. Indicative Scope: ${scope}.`
+        );
+        modalWhatsAppLink.href = `https://wa.me/919885651904?text=${encodedMsg}`;
+
+        successModal.classList.remove("opacity-0", "pointer-events-none");
+        successModal.classList.add("opacity-100", "pointer-events-auto");
+        modalContainer.classList.remove("scale-95");
+        modalContainer.classList.add("scale-100");
+        document.body.style.overflow = "hidden";
+        closeModalBtn.focus();
+      }
+
+      function closeModal() {
+        successModal.classList.add("opacity-0", "pointer-events-none");
+        successModal.classList.remove("opacity-100", "pointer-events-auto");
+        modalContainer.classList.add("scale-95");
+        modalContainer.classList.remove("scale-100");
+        document.body.style.overflow = "";
+      }
+
+      closeModalBtn.addEventListener("click", closeModal);
+      modalDismissBtn.addEventListener("click", closeModal);
+      successModal.addEventListener("click", (e) => {
+        if (e.target === successModal) closeModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !successModal.classList.contains("pointer-events-none")) {
+          closeModal();
+        }
+      });
+
+      // Form Submit Event (Formspree Integration + Instant Feedback)
+      inquiryForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const isNameValid = validateField(inputName, errName, inputName.value.trim().length >= 3);
+        const isPhoneValid = validateField(inputPhone, errPhone, indianPhoneRegex.test(inputPhone.value.trim()));
+        const isServiceValid = validateField(selectService, errService, selectService.value.trim() !== "");
+        const isLocationValid = validateField(inputLocation, errLocation, inputLocation.value.trim().length >= 2);
+
+        if (!isNameValid || !isPhoneValid || !isServiceValid || !isLocationValid) {
+          // Focus first invalid element
+          if (!isNameValid) inputName.focus();
+          else if (!isPhoneValid) inputPhone.focus();
+          else if (!isServiceValid) selectService.focus();
+          else if (!isLocationValid) inputLocation.focus();
+          return;
+        }
+
+        const nameVal = inputName.value.trim();
+        const phoneVal = inputPhone.value.trim();
+        const serviceVal = selectService.value;
+        const locationVal = inputLocation.value.trim();
+        const scopeVal = scopeOutput ? scopeOutput.textContent : "Standard Package";
+
+        const hiddenScopeInput = document.getElementById("form-hidden-scope");
+        if (hiddenScopeInput) {
+          hiddenScopeInput.value = scopeVal;
+        }
+
+        const submitBtn = document.getElementById("submit-inquiry-btn");
+        const originalBtnHtml = submitBtn ? submitBtn.innerHTML : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>Submitting to LSSE...</span>';
+        }
+
+        try {
+          // Submit data to Formspree
+          const formData = new FormData(inquiryForm);
+          await fetch(inquiryForm.action || "https://formspree.io/f/xovaazev", {
+            method: "POST",
+            body: formData,
+            headers: {
+              "Accept": "application/json"
+            }
+          });
+        } catch (err) {
+          console.warn("Formspree submission error (handled gracefully):", err);
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          }
+
+          // Open Success Modal with direct WhatsApp & phone contact
+          openModal(nameVal, serviceVal, locationVal, phoneVal, scopeVal);
+
+          // Reset form fields
+          inquiryForm.reset();
+          [inputName, inputPhone, selectService, inputLocation].forEach(el => {
+            el.classList.remove("border-emerald-500");
+          });
+        }
+      });
+    });
+
+    // Helper to preselect service from product cards and scroll smoothly
+    function selectServiceAndScroll(serviceName) {
+      const selectEl = document.getElementById("form-service");
+      if (selectEl) {
+        selectEl.value = serviceName;
+        selectEl.dispatchEvent(new Event("change"));
+      }
+      const quoteSec = document.getElementById("quote");
+      if (quoteSec) {
+        quoteSec.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  </script>
+
 </body>
 </html>
