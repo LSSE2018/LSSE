@@ -6,11 +6,17 @@
   <title>Products Gallery | Laxmi Security Systems & Electricals (LSSE)</title>
   <meta name="description" content="Explore CCTV cameras, NVR/DVR, networking hardware, biometric attendance, alarms, and smart home automation products at LSSE Old Gajuwaka, Visakhapatnam." />
 
-  <!-- Google Fonts & Font Awesome -->
+  <!-- Preconnect to external domains for faster DNS/TLS handshake -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+
+  <!-- Google Fonts with display=swap -->
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Non-blocking Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -53,15 +59,27 @@
     }
     .glass-card {
       background: rgba(30, 41, 59, 0.75);
-      backdrop-filter: blur(12px);
       border: 1px solid rgba(56, 189, 248, 0.15);
-      transition: all 0.3s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      content-visibility: auto;
+      contain-intrinsic-size: 300px 440px;
     }
     .glass-card:hover {
       border-color: rgba(56, 189, 248, 0.5);
       transform: translateY(-4px);
       box-shadow: 0 12px 30px -10px rgba(2, 132, 199, 0.35);
     }
+    /* Smooth Skeleton Shimmer while image loads */
+    .img-skeleton {
+      background: linear-gradient(90deg, #0b1222 25%, #162238 50%, #0b1222 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s infinite;
+    }
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .img-loaded { opacity: 1 !important; }
   </style>
 </head>
 <body class="bg-lsse-bg text-lsse-white antialiased min-h-screen flex flex-col">
@@ -128,6 +146,13 @@
       <!-- Product Cards Grid -->
       <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
 
+      <!-- Auto-load sentinel / Load More fallback -->
+      <div id="load-more-wrap" class="text-center mt-10 hidden">
+        <button id="load-more-btn" type="button" class="px-6 py-2.5 rounded-lg text-xs font-semibold bg-lsse-surface hover:bg-lsse-primary text-white border border-lsse-border transition-colors">
+          Load More Products
+        </button>
+      </div>
+
       <!-- Empty State -->
       <div id="empty-state" class="hidden text-center py-16 text-lsse-muted text-sm">
         No products found in this category yet.
@@ -142,82 +167,48 @@
     </div>
   </footer>
 
-  <!-- LIGHTBOX MODAL (Click image to view full screen) -->
-  <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4" onclick="closeLightbox()">
-    <button type="button" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-lsse-surface text-white flex items-center justify-center hover:bg-lsse-primary" aria-label="Close image">
+  <!-- LIGHTBOX MODAL (Fast preview + Keyboard arrows) -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-black/92 hidden items-center justify-center p-4" role="dialog" aria-modal="true">
+    <button type="button" id="lb-close" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-lsse-surface text-white flex items-center justify-center hover:bg-lsse-primary transition-colors" aria-label="Close image">
       <i class="fa-solid fa-xmark text-lg"></i>
     </button>
-    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[85vh] rounded-xl border border-lsse-accent/30 shadow-2xl object-contain" onclick="event.stopPropagation()" />
+    <button type="button" id="lb-prev" class="absolute left-4 sm:left-6 w-10 h-10 rounded-full bg-lsse-surface/80 text-white flex items-center justify-center hover:bg-lsse-primary transition-colors" aria-label="Previous image">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button type="button" id="lb-next" class="absolute right-4 sm:right-6 w-10 h-10 rounded-full bg-lsse-surface/80 text-white flex items-center justify-center hover:bg-lsse-primary transition-colors" aria-label="Next image">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="relative flex flex-col items-center max-w-full max-h-[90vh]">
+      <div id="lb-spinner" class="w-10 h-10 border-4 border-lsse-accent/30 border-t-lsse-accent rounded-full animate-spin hidden my-16"></div>
+      <img id="lightbox-img" src="" alt="" decoding="async" class="max-w-full max-h-[82vh] rounded-xl border border-lsse-accent/30 shadow-2xl object-contain transition-opacity duration-200" />
+      <p id="lb-caption" class="text-xs text-lsse-muted mt-3 font-medium"></p>
+    </div>
   </div>
 
-  <!-- PRODUCT IMAGES DATA -->
+  <!-- OPTIMIZED SCRIPT -->
   <script>
     const productImages = [
-      "1797589532107.png",
-      "1797589633462.png",
-      "1797589732602.png",
-      "1797589831871.png",
-      "1797589956476.png",
-      "1797590096120.png",
-      "1797590250999.png",
-      "1797590561666.png",
-      "1797590653841.png",
-      "1797590787171.png",
-      "1797590942756.png",
-      "1797591078045.png",
-      "1797591353544.png",
-      "1797591482867.png",
-      "1797591738569.png",
-      "1797592015628.png",
-      "1797592485785.png",
-      "1797598892169.png",
-      "1797599054794.png",
-      "1797599981431.png",
-      "1797600079733.png",
-      "1797600211742.png",
-      "1797600303953.png",
-      "1797600524223.png",
-      "1797600931620.png",
-      "1797601190640.png",
-      "1797601289651.png",
-      "1797601376630.png",
-      "1797601862749.png",
-      "1797602089949.png",
-      "1797602346432.png",
-      "1797602393183.png",
-      "1797665701508.png",
-      "1797665856985.png",
-      "1797666062803.png",
-      "1797681955340.png",
-      "1797682112023.png",
-      "1797682663293.png",
-      "1797682765742.png",
-      "1797682965517.png",
-      "1797682998684.png",
-      "1797683446070.png",
-      "1797684231755.png",
-      "1797839857002.png",
-      "1797907813897.png",
-      "1797922186490.png",
-      "1797922234877.png",
-      "Gemini_Generated_Image (2).png",
-      "Gemini_Generated_Image (4).png",
-      "Gemini_Generated_Image (7).png",
-      "Gemini_Generated_Image (8).png",
-      "Gemini_Generated_Image (10).png",
-      "Gemini_Generated_Image (11).png",
-      "Gemini_Generated_Image (12).png",
-      "Gemini_Generated_Image (14).png",
-      "Gemini_Generated_Image_3d1db1826852c193.png",
-      "Gemini_Generated_Image_46161afeb462d1c5.png",
-      "Gemini_Generated_Image_b39a43e56e9753bc.png",
-      "MAXXION3MPINDOOR.png",
-      "Z45Q.png"
+      "1797589532107.png", "1797589633462.png", "1797589732602.png", "1797589831871.png",
+      "1797589956476.png", "1797590096120.png", "1797590250999.png", "1797590561666.png",
+      "1797590653841.png", "1797590787171.png", "1797590942756.png", "1797591078045.png",
+      "1797591353544.png", "1797591482867.png", "1797591738569.png", "1797592015628.png",
+      "1797592485785.png", "1797598892169.png", "1797599054794.png", "1797599981431.png",
+      "1797600079733.png", "1797600211742.png", "1797600303953.png", "1797600524223.png",
+      "1797600931620.png", "1797601190640.png", "1797601289651.png", "1797601376630.png",
+      "1797601862749.png", "1797602089949.png", "1797602346432.png", "1797602393183.png",
+      "1797665701508.png", "1797665856985.png", "1797666062803.png", "1797681955340.png",
+      "1797682112023.png", "1797682663293.png", "1797682765742.png", "1797682965517.png",
+      "1797682998684.png", "1797683446070.png", "1797684231755.png", "1797839857002.png",
+      "1797907813897.png", "1797922186490.png", "1797922234877.png", "Gemini_Generated_Image (2).png",
+      "Gemini_Generated_Image (4).png", "Gemini_Generated_Image (7).png", "Gemini_Generated_Image (8).png",
+      "Gemini_Generated_Image (10).png", "Gemini_Generated_Image (11).png", "Gemini_Generated_Image (12).png",
+      "Gemini_Generated_Image (14).png", "Gemini_Generated_Image_3d1db1826852c193.png",
+      "Gemini_Generated_Image_46161afeb462d1c5.png", "Gemini_Generated_Image_b39a43e56e9753bc.png",
+      "MAXXION3MPINDOOR.png", "Z45Q.png"
     ];
 
-    // Automatic ga product cards create chestundi
     const productsData = productImages.map((file, index) => {
-      // Custom titles for named products
       let title = `LSSE Product #${index + 1}`;
       let category = "surveillance";
       let desc = "Contact LSSE for specifications, warranty, and best price.";
@@ -226,45 +217,49 @@
         title = "CP-PLUS Z45Q Wi-Fi Camera";
         desc = "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio.";
       } else if (file === "MAXXION3MPINDOOR.png") {
+        // Double-check if this should be INDOOR or OUTDOOR
         title = "MAXXION 3MP OUTDOOR Camera";
-        desc = "High-definition 3MP indoor surveillance camera for home and office.";
+        desc = "High-definition 3MP surveillance camera for home and office.";
       }
 
-      return {
-        title: title,
-        category: category,
-        image: file, // Okavela images/ folder lo unte, "images/" + file ani pettandi
-        price: "Call for Best Price",
-        desc: desc
-      };
+      return { title, category, image: file, price: "Call for Best Price", desc };
     });
+
+    const BATCH_SIZE = 12; // Load 12 cards at a time for instant initial open
+    let currentFilter = "all";
+    let filteredList = productsData;
+    let renderedCount = 0;
+    let activeLightboxIndex = 0;
 
     const grid = document.getElementById("gallery-grid");
     const emptyState = document.getElementById("empty-state");
+    const loadMoreWrap = document.getElementById("load-more-wrap");
+    const loadMoreBtn = document.getElementById("load-more-btn");
     const filterButtons = document.querySelectorAll(".cat-btn");
 
-    function renderProducts(filter = "all") {
-      const filtered = filter === "all" 
-        ? productsData 
-        : productsData.filter(p => p.category === filter);
+    const lb = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lightbox-img");
+    const lbCaption = document.getElementById("lb-caption");
+    const lbSpinner = document.getElementById("lb-spinner");
 
-      grid.innerHTML = "";
-      if (filtered.length === 0) {
-        emptyState.classList.remove("hidden");
-        return;
-      }
-      emptyState.classList.add("hidden");
+    function createCardHTML(item, globalIndex) {
+      const isPriority = globalIndex < 4; // Prioritize first row above the fold
+      const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}" (${item.image}). Please share price and availability.`);
+      const imgSrc = encodeURI(item.image);
 
-      filtered.forEach(item => {
-        const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}" (${item.image}). Please share price and availability.`);
-        const card = document.createElement("div");
-        card.className = "glass-card rounded-2xl overflow-hidden flex flex-col";
-        card.innerHTML = `
-          <div class="relative bg-[#080d19] aspect-[4/5] overflow-hidden cursor-pointer group" onclick="openLightbox('${item.image}', '${item.title}')">
-            <img src="${encodeURI(item.image)}" alt="${item.title}" loading="lazy"
-                 onerror="this.src='https://placehold.co/600x750/0B1120/38BDF8?text=Image+Not+Found'"
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-lsse-bg/85 border border-lsse-accent/30 text-[10px] font-mono uppercase text-lsse-accent">
+      return `
+        <div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative img-skeleton aspect-[4/5] overflow-hidden cursor-pointer group" data-index="${globalIndex}">
+            <img src="${imgSrc}"
+                 alt="${item.title}"
+                 width="400" height="500"
+                 loading="${isPriority ? 'eager' : 'lazy'}"
+                 fetchpriority="${isPriority ? 'high' : 'low'}"
+                 decoding="async"
+                 onload="this.classList.add('img-loaded'); this.parentElement.classList.remove('img-skeleton');"
+                 onerror="this.src='https://placehold.co/600x750/0B1120/38BDF8?text=Image+Not+Found'; this.classList.add('img-loaded'); this.parentElement.classList.remove('img-skeleton');"
+                 class="w-full h-full object-cover opacity-0 transition-all duration-300 group-hover:scale-105" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-lsse-bg/85 border border-lsse-accent/30 text-[10px] font-mono uppercase text-lsse-accent pointer-events-none">
               ${item.category}
             </span>
           </div>
@@ -281,11 +276,66 @@
               </a>
             </div>
           </div>
-        `;
-        grid.appendChild(card);
-      });
+        </div>
+      `;
     }
 
+    function appendNextBatch() {
+      const nextSlice = filteredList.slice(renderedCount, renderedCount + BATCH_SIZE);
+      if (nextSlice.length === 0) return;
+
+      const fragment = document.createDocumentFragment();
+      const temp = document.createElement("div");
+      temp.innerHTML = nextSlice.map((item, i) => createCardHTML(item, renderedCount + i)).join("");
+
+      while (temp.firstElementChild) {
+        fragment.appendChild(temp.firstElementChild);
+      }
+
+      grid.appendChild(fragment);
+      renderedCount += nextSlice.length;
+
+      if (renderedCount < filteredList.length) {
+        loadMoreWrap.classList.remove("hidden");
+      } else {
+        loadMoreWrap.classList.add("hidden");
+      }
+    }
+
+    function renderProducts(filter = "all") {
+      currentFilter = filter;
+      filteredList = filter === "all" ? productsData : productsData.filter(p => p.category === filter);
+      renderedCount = 0;
+      grid.innerHTML = "";
+
+      if (filteredList.length === 0) {
+        emptyState.classList.remove("hidden");
+        loadMoreWrap.classList.add("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+      appendNextBatch();
+    }
+
+    // Infinite scroll using IntersectionObserver (loads next 12 automatically)
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && renderedCount < filteredList.length) {
+        appendNextBatch();
+      }
+    }, { rootMargin: "300px" });
+    observer.observe(loadMoreWrap);
+
+    loadMoreBtn.addEventListener("click", appendNextBatch);
+
+    // Event delegation for image clicks (faster than 60 inline onclicks)
+    grid.addEventListener("click", (e) => {
+      const trigger = e.target.closest("[data-index]");
+      if (!trigger) return;
+      openLightbox(parseInt(trigger.dataset.index, 10));
+    });
+
+    // Category filters
     filterButtons.forEach(btn => {
       btn.addEventListener("click", () => {
         filterButtons.forEach(b => {
@@ -298,21 +348,54 @@
       });
     });
 
-    function openLightbox(src, alt) {
-      const lb = document.getElementById("lightbox");
-      const img = document.getElementById("lightbox-img");
-      img.src = encodeURI(src);
-      img.alt = alt;
+    // Lightbox logic
+    function showLightboxImage(index) {
+      activeLightboxIndex = (index + filteredList.length) % filteredList.length;
+      const item = filteredList[activeLightboxIndex];
+
+      lbImg.classList.add("opacity-0");
+      lbSpinner.classList.remove("hidden");
+      lbCaption.textContent = `${item.title} (${activeLightboxIndex + 1} / ${filteredList.length})`;
+
+      const src = encodeURI(item.image);
+      lbImg.onload = () => {
+        lbSpinner.classList.add("hidden");
+        lbImg.classList.remove("opacity-0");
+      };
+      lbImg.src = src;
+      lbImg.alt = item.title;
+
+      // Preload next & previous image in background for instant switching
+      const nextItem = filteredList[(activeLightboxIndex + 1) % filteredList.length];
+      if (nextItem) new Image().src = encodeURI(nextItem.image);
+    }
+
+    function openLightbox(index) {
       lb.classList.remove("hidden");
       lb.classList.add("flex");
+      document.body.style.overflow = "hidden";
+      showLightboxImage(index);
     }
 
     function closeLightbox() {
-      const lb = document.getElementById("lightbox");
       lb.classList.add("hidden");
       lb.classList.remove("flex");
+      document.body.style.overflow = "";
     }
 
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", (e) => { e.stopPropagation(); showLightboxImage(activeLightboxIndex - 1); });
+    document.getElementById("lb-next").addEventListener("click", (e) => { e.stopPropagation(); showLightboxImage(activeLightboxIndex + 1); });
+    lb.addEventListener("click", (e) => { if (e.target === lb) closeLightbox(); });
+
+    document.addEventListener("keydown", (e) => {
+      if (lb.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") showLightboxImage(activeLightboxIndex + 1);
+      if (e.key === "ArrowLeft") showLightboxImage(activeLightboxIndex - 1);
+    });
+
+    // Initial render
     renderProducts("all");
   </script>
 </body>
