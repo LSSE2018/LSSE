@@ -110,7 +110,7 @@
             Our Products Gallery
           </h1>
           <p class="text-lsse-muted text-sm mt-2 max-w-2xl">
-            Browse our latest CCTV cameras, NVRs, networking gear, biometric terminals, alarm panels, and smart home switches. Click any product to enquire on WhatsApp.
+            Browse our latest CCTV cameras, NVRs, networking gear, biometric terminals, alarm panels, and smart home switches. Click any product to view full screen or enquire on WhatsApp.
           </p>
         </div>
 
@@ -125,7 +125,7 @@
         </div>
       </div>
 
-      <!-- Product Cards Grid (Automatically populated from productsData below) -->
+      <!-- Product Cards Grid -->
       <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
 
       <!-- Empty State -->
@@ -150,53 +150,104 @@
     <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[85vh] rounded-xl border border-lsse-accent/30 shadow-2xl object-contain" onclick="event.stopPropagation()" />
   </div>
 
-  <!-- PRODUCT IMAGES DATA — IKADA MEE IMAGES EASY GA UPDATE CHESUKOVACHU -->
+  <!-- PRODUCT IMAGES DATA -->
   <script>
-    const productsData = [
-      {
-        title: "CP-PLUS Z45Q Wi-Fi Camera",
-        category: "surveillance",
-        image: "images/cp-plus-z45q.jpg",
-        price: "Call for Best Price",
-        desc: "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio."
-      },
-      {
-        title: "Qubo 5MP 360° PRIME",
-        category: "surveillance",
-        image: "images/qubo-5mp.jpg",
-        price: "Call for Best Price",
-        desc: "5MP ultra-HD 360° smart security camera with AI motion detection."
-      },
-      {
-        title: "TP-Link ER605 / TL-SG108E",
-        category: "network",
-        image: "images/network-switch.jpg",
-        price: "Call for Best Price",
-        desc: "Enterprise VPN router and managed gigabit switch for stable networks."
-      },
-      {
-        title: "eSSL AiFace / MB160 Biometric",
-        category: "biometric",
-        image: "images/essl-biometric.jpg",
-        price: "Call for Best Price",
-        desc: "Fast AI face recognition and fingerprint attendance terminal."
-      },
-      {
-        title: "Wireless GSM Alarm Panel",
-        category: "alarms",
-        image: "images/alarm-panel.jpg",
-        price: "Call for Best Price",
-        desc: "PIR motion, door/shutter sensors with instant 4G/GSM alert dialer."
-      },
-      {
-        title: "Tata Power EZ HOME Smart Switch",
-        category: "automation",
-        image: "images/smart-switch.jpg",
-        price: "Call for Best Price",
-        desc: "Retrofit smart switch & dimmer module for app and voice control."
-      }
-      // Kotha image add cheyadaniki, pai { ... } block ni copy chesi comma (,) tho kindha paste cheyandi!
+    const productImages = [
+      // From Image 3
+      "1797589532107.png",
+      "1797589633462.png",
+      "1797589732602.png",
+      "1797589831871.png",
+      "1797589956476.png",
+      "1797590096120.png",
+      "1797590250999.png",
+      "1797590561666.png",
+      "1797590653841.png",
+
+      // From Image 1
+      "1797590787171.png",
+      "1797590942756.png",
+      "1797591078045.png",
+      "1797591353544.png",
+      "1797591482867.png",
+      "1797591738569.png",
+      "1797592015628.png",
+      "1797592485785.png",
+      "1797598892169.png",
+      "1797599054794.png",
+      "1797599615276.png",
+      "1797599981431.png",
+      "1797600079733.png",
+      "1797600211742.png",
+      "1797600303953.png",
+      "1797600524223.png",
+      "1797600931620.png",
+      "1797601190640.png",
+      "1797601289651.png",
+      "1797601376630.png",
+      "1797601862749.png",
+      "1797602089949.png",
+      "1797602119302.png",
+      "1797602346432.png",
+      "1797602393183.png",
+      "1797665701508(1).png",
+      "1797665701508.png",
+      "1797665856985.png",
+
+      // From Image 2
+      "1797666062803.png",
+      "1797681955340.png",
+      "1797682112023.png",
+      "1797682663293.png",
+      "1797682765742.png",
+      "1797682965517.png",
+      "1797682998684.png",
+      "1797683446070.png",
+      "1797684231755.png",
+      "1797684385076.png",
+      "1797839857002.png",
+      "1797907813897.png",
+      "1797922186490.png",
+      "1797922234877.png",
+      "Gemini_Generated_Image (2).png",
+      "Gemini_Generated_Image (4).png",
+      "Gemini_Generated_Image (6).png",
+      "Gemini_Generated_Image (7).png",
+      "Gemini_Generated_Image (8).png",
+      "Gemini_Generated_Image (10).png",
+      "Gemini_Generated_Image (11).png",
+      "Gemini_Generated_Image (12).png",
+      "Gemini_Generated_Image (14).png",
+      "Gemini_Generated_Image_3d1db1826852c193.png",
+      "Gemini_Generated_Image_46161afeb462d1c5.png",
+      "Gemini_Generated_Image_b39a43e56e9753bc.png",
+      "MAXXION3MPINDOOR.png",
+      "Z45Q.png"
     ];
+
+    // Automatic ga product cards create chestundi
+    const productsData = productImages.map((file, index) => {
+      // Custom titles for named products
+      let title = `LSSE Product #${index + 1}`;
+      let category = "surveillance";
+      let desc = "Contact LSSE for specifications, warranty, and best price.";
+
+      if (file === "Z45Q.png") {
+        title = "CP-PLUS Z45Q Wi-Fi Camera";
+        desc = "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio.";
+      } else if (file === "MAXXION3MPINDOOR.png") {
+        title = "MAXXION 3MP Indoor Camera";
+        desc = "High-definition 3MP indoor surveillance camera for home and office.";
+      }
+
+      return {
+        title: title,
+        category: category,
+        image: file, // Okavela images/ folder lo unte, "images/" + file ani pettandi
+        price: "Call for Best Price",
+        desc: desc
+      };
+    });
 
     const grid = document.getElementById("gallery-grid");
     const emptyState = document.getElementById("empty-state");
@@ -215,13 +266,13 @@
       emptyState.classList.add("hidden");
 
       filtered.forEach(item => {
-        const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}". Please share price and availability.`);
+        const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}" (${item.image}). Please share price and availability.`);
         const card = document.createElement("div");
         card.className = "glass-card rounded-2xl overflow-hidden flex flex-col";
         card.innerHTML = `
           <div class="relative bg-[#080d19] aspect-[4/5] overflow-hidden cursor-pointer group" onclick="openLightbox('${item.image}', '${item.title}')">
-            <img src="${item.image}" alt="${item.title}" loading="lazy"
-                 onerror="this.src='https://placehold.co/600x750/0B1120/38BDF8?text=Add+Image+in+images/'"
+            <img src="${encodeURI(item.image)}" alt="${item.title}" loading="lazy"
+                 onerror="this.src='https://placehold.co/600x750/0B1120/38BDF8?text=Image+Not+Found'"
                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
             <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-lsse-bg/85 border border-lsse-accent/30 text-[10px] font-mono uppercase text-lsse-accent">
               ${item.category}
@@ -260,7 +311,7 @@
     function openLightbox(src, alt) {
       const lb = document.getElementById("lightbox");
       const img = document.getElementById("lightbox-img");
-      img.src = src;
+      img.src = encodeURI(src);
       img.alt = alt;
       lb.classList.remove("hidden");
       lb.classList.add("flex");
