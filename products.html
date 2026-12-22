@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products Gallery | Laxmi Security Systems & Electricals (LSSE)</title>
+  <meta name="description" content="Explore CCTV cameras, NVR/DVR, networking hardware, biometric attendance, alarms, and smart home automation products at LSSE Old Gajuwaka, Visakhapatnam." />
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            lsse: {
+              bg: '#0B1120',
+              surface: '#1E293B',
+              primary: '#0284C7',
+              accent: '#38BDF8',
+              white: '#F8FAFC',
+              muted: '#94A3B8',
+              border: 'rgba(56, 189, 248, 0.15)',
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body { background-color: #0B1120; color: #F8FAFC; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .bg-tech-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    }
+    .glass-nav {
+      background: rgba(11, 17, 32, 0.90);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.15);
+    }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.15);
+      transition: all 0.3s ease;
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px -10px rgba(2, 132, 199, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-lsse-bg text-lsse-white antialiased min-h-screen flex flex-col">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 w-full z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-lsse-primary to-[#0f172a] border border-lsse-accent/40 flex items-center justify-center">
+          <i class="fa-solid fa-shield-halved text-lsse-accent text-lg"></i>
+        </div>
+        <div>
+          <span class="text-xl font-extrabold tracking-wider text-white">LSSE</span>
+          <span class="block text-[11px] text-lsse-muted">Laxmi Security Systems & Electricals</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html#hero" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Home</a>
+        <a href="products.html" class="text-sm font-semibold text-lsse-accent">Products</a>
+        <a href="index.html#services" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Solutions & Services</a>
+        <a href="index.html#store" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Experience Store</a>
+        <a href="index.html#contact" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <a href="https://wa.me/919885651904?text=Hello%20LSSE%2C%20I%20want%20to%20enquire%20about%20your%20products." 
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg font-semibold text-xs text-white bg-emerald-600 hover:bg-emerald-500 transition-all">
+        <i class="fa-brands fa-whatsapp text-sm"></i>
+        <span>Enquire Now</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 bg-tech-grid py-12 lg:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-2 text-xs text-lsse-accent hover:underline mb-3">
+            <i class="fa-solid fa-arrow-left"></i> Back to Home
+          </a>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Our Products Gallery
+          </h1>
+          <p class="text-lsse-muted text-sm mt-2 max-w-2xl">
+            Browse our latest CCTV cameras, NVRs, networking gear, biometric terminals, alarm panels, and smart home switches. Click any product to enquire on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2" id="category-filters">
+          <button type="button" data-cat="all" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-primary text-white border border-lsse-accent transition-all">All</button>
+          <button type="button" data-cat="surveillance" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Surveillance</button>
+          <button type="button" data-cat="network" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Networking</button>
+          <button type="button" data-cat="biometric" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Biometrics</button>
+          <button type="button" data-cat="alarms" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Alarms</button>
+          <button type="button" data-cat="automation" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Smart Home</button>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid (Automatically populated from productsData below) -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden text-center py-16 text-lsse-muted text-sm">
+        No products found in this category yet.
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#050914] text-lsse-muted text-xs py-8 border-t border-lsse-border/40 text-center">
+    <div class="max-w-7xl mx-auto px-4">
+      © 2026 Laxmi Security Systems & Electricals (LSSE) • Old Gajuwaka, Visakhapatnam • +91 9885651904
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL (Click image to view full screen) -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4" onclick="closeLightbox()">
+    <button type="button" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-lsse-surface text-white flex items-center justify-center hover:bg-lsse-primary" aria-label="Close image">
+      <i class="fa-solid fa-xmark text-lg"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[85vh] rounded-xl border border-lsse-accent/30 shadow-2xl object-contain" onclick="event.stopPropagation()" />
+  </div>
+
+  <!-- PRODUCT IMAGES DATA — IKADA MEE IMAGES EASY GA UPDATE CHESUKOVACHU -->
+  <script>
+    const productsData = [
+      {
+        title: "CP-PLUS Z45Q Wi-Fi Camera",
+        category: "surveillance",
+        image: "images/cp-plus-z45q.jpg",
+        price: "Call for Best Price",
+        desc: "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio."
+      },
+      {
+        title: "Qubo 5MP 360° PRIME",
+        category: "surveillance",
+        image: "images/qubo-5mp.jpg",
+        price: "Call for Best Price",
+        desc: "5MP ultra-HD 360° smart security camera with AI motion detection."
+      },
+      {
+        title: "TP-Link ER605 / TL-SG108E",
+        category: "network",
+        image: "images/network-switch.jpg",
+        price: "Call for Best Price",
+        desc: "Enterprise VPN router and managed gigabit switch for stable networks."
+      },
+      {
+        title: "eSSL AiFace / MB160 Biometric",
+        category: "biometric",
+        image: "images/essl-biometric.jpg",
+        price: "Call for Best Price",
+        desc: "Fast AI face recognition and fingerprint attendance terminal."
+      },
+      {
+        title: "Wireless GSM Alarm Panel",
+        category: "alarms",
+        image: "images/alarm-panel.jpg",
+        price: "Call for Best Price",
+        desc: "PIR motion, door/shutter sensors with instant 4G/GSM alert dialer."
+      },
+      {
+        title: "Tata Power EZ HOME Smart Switch",
+        category: "automation",
+        image: "images/smart-switch.jpg",
+        price: "Call for Best Price",
+        desc: "Retrofit smart switch & dimmer module for app and voice control."
+      }
+      // Kotha image add cheyadaniki, pai { ... } block ni copy chesi comma (,) tho kindha paste cheyandi!
+    ];
+
+    const grid = document.getElementById("gallery-grid");
+    const emptyState = document.getElementById("empty-state");
+    const filterButtons = document.querySelectorAll(".cat-btn");
+
+    function renderProducts(filter = "all") {
+      const filtered = filter === "all" 
+        ? productsData 
+        : productsData.filter(p => p.category === filter);
+
+      grid.innerHTML = "";
+      if (filtered.length === 0) {
+        emptyState.classList.remove("hidden");
+        return;
+      }
+      emptyState.classList.add("hidden");
+
+      filtered.forEach(item => {
+        const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}". Please share price and availability.`);
+        const card = document.createElement("div");
+        card.className = "glass-card rounded-2xl overflow-hidden flex flex-col";
+        card.innerHTML = `
+          <div class="relative bg-[#080d19] aspect-[4/5] overflow-hidden cursor-pointer group" onclick="openLightbox('${item.image}', '${item.title}')">
+            <img src="${item.image}" alt="${item.title}" loading="lazy"
+                 onerror="this.src='https://placehold.co/600x750/0B1120/38BDF8?text=Add+Image+in+images/'"
+                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded bg-lsse-bg/85 border border-lsse-accent/30 text-[10px] font-mono uppercase text-lsse-accent">
+              ${item.category}
+            </span>
+          </div>
+          <div class="p-4 flex flex-col flex-1 justify-between">
+            <div>
+              <h3 class="text-sm font-bold text-white mb-1">${item.title}</h3>
+              <p class="text-[11px] text-lsse-muted leading-relaxed mb-3">${item.desc}</p>
+            </div>
+            <div class="flex items-center justify-between gap-2 pt-3 border-t border-lsse-border/50">
+              <span class="text-[11px] font-mono font-semibold text-lsse-accent">${item.price}</span>
+              <a href="https://wa.me/919885651904?text=${waText}" target="_blank" rel="noopener noreferrer"
+                 class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors">
+                <i class="fa-brands fa-whatsapp"></i> Enquire
+              </a>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach(b => {
+          b.classList.remove("bg-lsse-primary", "text-white", "border-lsse-accent");
+          b.classList.add("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+        });
+        btn.classList.add("bg-lsse-primary", "text-white", "border-lsse-accent");
+        btn.classList.remove("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+        renderProducts(btn.dataset.cat);
+      });
+    });
+
+    function openLightbox(src, alt) {
+      const lb = document.getElementById("lightbox");
+      const img = document.getElementById("lightbox-img");
+      img.src = src;
+      img.alt = alt;
+      lb.classList.remove("hidden");
+      lb.classList.add("flex");
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById("lightbox");
+      lb.classList.add("hidden");
+      lb.classList.remove("flex");
+    }
+
+    renderProducts("all");
+  </script>
+</body>
+</html>
