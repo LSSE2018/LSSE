@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products Gallery | Laxmi Security Systems & Electricals (LSSE)</title>
-  <meta name="description" content="Explore CCTV cameras, NVR/DVR, networking hardware, biometric attendance, alarms, and smart home automation products at LSSE Old Gajuwaka, Visakhapatnam." />
+  <meta name="description" content="Explore CCTV cameras, NVR/DVR, networking hardware, biometric attendance, alarms, smart home automation products, and accessories at LSSE Old Gajuwaka, Visakhapatnam." />
 
   <!-- Preconnect to external domains for faster DNS/TLS handshake -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -100,8 +100,8 @@
       <nav class="hidden md:flex items-center gap-8">
         <a href="index.html#hero" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Home</a>
         <a href="products.html" class="text-sm font-semibold text-lsse-accent">Products</a>
-        <a href="index.html#services" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Solutions & Services</a>
-        <a href="index.html#store" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Experience Store</a>
+        <a href="services.html" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Solutions & Services</a>
+        <a href="store.html" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Experience Store</a>
         <a href="index.html#contact" class="text-sm font-medium text-lsse-muted hover:text-white transition-colors">Contact</a>
       </nav>
 
@@ -128,7 +128,7 @@
             Our Products Gallery
           </h1>
           <p class="text-lsse-muted text-sm mt-2 max-w-2xl">
-            Browse our latest CCTV cameras, NVRs, networking gear, biometric terminals, alarm panels, and smart home switches. Click any product to view full screen or enquire on WhatsApp.
+            Browse our latest CCTV cameras, NVRs, networking gear, biometric terminals, alarm panels, smart home switches, and accessories. Click any product to view full screen or enquire on WhatsApp.
           </p>
         </div>
 
@@ -140,6 +140,7 @@
           <button type="button" data-cat="biometric" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Biometrics</button>
           <button type="button" data-cat="alarms" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Alarms</button>
           <button type="button" data-cat="automation" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Smart Home</button>
+          <button type="button" data-cat="accessories" class="cat-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border transition-all">Accessories</button>
         </div>
       </div>
 
@@ -158,6 +159,32 @@
         No products found in this category yet.
       </div>
     </div>
+
+    <!-- ACCESSORIES & HARDWARE SECTION -->
+    <section id="accessories-section" class="max-w-7xl mx-auto px-4 sm:px-6 pt-14 pb-8 border-t border-lsse-border/50 mt-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-[11px] font-mono uppercase tracking-widest text-lsse-accent">Complete Installation Spares</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Accessories & Hardware</h2>
+          <p class="text-lsse-muted text-xs sm:text-sm mt-1">CCTV spares, networking hardware, cables, racks, EM locks, fire & burglar alarm sensors, and smart home accessories available at LSSE Old Gajuwaka.</p>
+        </div>
+
+        <!-- Sub-filter for Accessories -->
+        <div class="flex flex-wrap gap-2" id="acc-filters">
+          <button type="button" data-acc="all" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-primary text-white border border-lsse-accent">All</button>
+          <button type="button" data-acc="cctv-acc" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">CCTV & Power</button>
+          <button type="button" data-acc="network-acc" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">Networking</button>
+          <button type="button" data-acc="cables-racks" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">Cables & Racks</button>
+          <button type="button" data-acc="hdmi-net" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">HDMI & Fiber</button>
+          <button type="button" data-acc="access-locks" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">EM Locks & Cards</button>
+          <button type="button" data-acc="alarms-fire" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">Fire & Burglar Alarms</button>
+          <button type="button" data-acc="automation-acc" class="acc-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-lsse-surface text-lsse-muted hover:text-white border border-lsse-border">Smart Home</button>
+        </div>
+      </div>
+
+      <!-- Accessories Grid -->
+      <div id="accessories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+    </section>
   </main>
 
   <!-- FOOTER -->
@@ -188,45 +215,70 @@
 
   <!-- OPTIMIZED SCRIPT -->
   <script>
-    const productImages = [
-      "1797589532107.png", "1797589633462.png", "1797589732602.png", "1797589831871.png",
-      "1797589956476.png", "1797590096120.png", "1797590250999.png", "1797590561666.png",
-      "1797590653841.png", "1797590787171.png", "1797590942756.png", "1797591078045.png",
-      "1797591353544.png", "1797591482867.png", "1797591738569.png", "1797592015628.png",
-      "1797592485785.png", "1797598892169.png", "1797599054794.png",
-      "1797600079733.png", "1797600211742.png", "1797600303953.png", "1797600524223.png",
-      "1797600931620.png", "1797601190640.png", "1797601289651.png", "1797601376630.png",
-      "1797601862749.png",
-      "1797602393183.png",
-      "1797665701508.png", "1797665856985.png", "1797666062803.png", "1797681955340.png",
-      "1797682112023.png", "1797682663293.png", "1797682765742.png", "1797682965517.png",
-      "1797682998684.png", "1797683446070.png", "1797684231755.png", "1797839857002.png",
-      "1797907813897.png", "1797922186490.png", "1797922234877.png", "Gemini_Generated_Image (2).png",
-      "Gemini_Generated_Image (4).png", "Gemini_Generated_Image (8).png",
-      "Gemini_Generated_Image (10).png", "Gemini_Generated_Image (11).png", "Gemini_Generated_Image (12).png",
-      "Gemini_Generated_Image (14).png", "Gemini_Generated_Image_3d1db1826852c193.png",
-      "Gemini_Generated_Image_46161afeb462d1c5.png", "Gemini_Generated_Image_b39a43e56e9753bc.png",
-      "MAXXION3MPINDOOR.png", "Z45Q.png"
+    // =========================================================================
+    // 1. PRODUCT LIST (Easy to edit name, category & description for every item)
+    // Valid categories: "surveillance", "network", "biometric", "alarms", "automation"
+    // =========================================================================
+    const productsData = [
+      { image: "1797589532107.png", title: "LSSE Product #1", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797589633462.png", title: "LSSE Product #2", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797589732602.png", title: "LSSE Product #3", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797589831871.png", title: "LSSE Product #4", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797589956476.png", title: "LSSE Product #5", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590096120.png", title: "LSSE Product #6", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590250999.png", title: "LSSE Product #7", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590561666.png", title: "LSSE Product #8", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590653841.png", title: "LSSE Product #9", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590787171.png", title: "LSSE Product #10", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797590942756.png", title: "LSSE Product #11", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797591078045.png", title: "LSSE Product #12", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797591353544.png", title: "LSSE Product #13", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797591482867.png", title: "LSSE Product #14", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797591738569.png", title: "LSSE Product #15", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797592015628.png", title: "LSSE Product #16", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797592485785.png", title: "LSSE Product #17", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797598892169.png", title: "LSSE Product #18", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797599054794.png", title: "LSSE Product #19", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797600079733.png", title: "LSSE Product #20", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797600211742.png", title: "LSSE Product #21", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797600303953.png", title: "LSSE Product #22", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797600524223.png", title: "LSSE Product #23", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797600931620.png", title: "LSSE Product #24", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797601190640.png", title: "LSSE Product #25", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797601289651.png", title: "LSSE Product #26", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797601376630.png", title: "LSSE Product #27", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797601862749.png", title: "LSSE Product #28", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797602393183.png", title: "LSSE Product #29", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797665701508.png", title: "LSSE Product #30", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797665856985.png", title: "LSSE Product #31", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797666062803.png", title: "LSSE Product #32", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797681955340.png", title: "LSSE Product #33", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797682112023.png", title: "LSSE Product #34", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797682663293.png", title: "LSSE Product #35", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797682765742.png", title: "LSSE Product #36", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797682965517.png", title: "LSSE Product #37", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797682998684.png", title: "LSSE Product #38", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797683446070.png", title: "LSSE Product #39", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797684231755.png", title: "LSSE Product #40", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797839857002.png", title: "LSSE Product #41", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797907813897.png", title: "LSSE Product #42", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797922186490.png", title: "LSSE Product #43", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "1797922234877.png", title: "LSSE Product #44", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (2).png", title: "LSSE Product #45", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (4).png", title: "LSSE Product #46", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (8).png", title: "LSSE Product #47", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (10).png", title: "LSSE Product #48", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (11).png", title: "LSSE Product #49", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (12).png", title: "LSSE Product #50", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image (14).png", title: "LSSE Product #51", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image_3d1db1826852c193.png", title: "LSSE Product #52", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image_46161afeb462d1c5.png", title: "LSSE Product #53", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "Gemini_Generated_Image_b39a43e56e9753bc.png", title: "LSSE Product #54", category: "surveillance", price: "Call for Best Price", desc: "Contact LSSE for specifications, warranty, and best price." },
+      { image: "MAXXION3MPINDOOR.png", title: "MAXXION 3MP OUTDOOR Camera", category: "surveillance", price: "Call for Best Price", desc: "High-definition 3MP surveillance camera for home and office." },
+      { image: "Z45Q.png", title: "CP-PLUS Z45Q Wi-Fi Camera", category: "surveillance", price: "Call for Best Price", desc: "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio." },
     ];
 
-    const productsData = productImages.map((file, index) => {
-      let title = `LSSE Product #${index + 1}`;
-      let category = "surveillance";
-      let desc = "Contact LSSE for specifications, warranty, and best price.";
-
-      if (file === "Z45Q.png") {
-        title = "CP-PLUS Z45Q Wi-Fi Camera";
-        desc = "Smart Wi-Fi indoor PT camera with clear night vision and two-way audio.";
-      } else if (file === "MAXXION3MPINDOOR.png") {
-        // Double-check if this should be INDOOR or OUTDOOR
-        title = "MAXXION 3MP OUTDOOR Camera";
-        desc = "High-definition 3MP surveillance camera for home and office.";
-      }
-
-      return { title, category, image: file, price: "Call for Best Price", desc };
-    });
-
-    const BATCH_SIZE = 12; // Load 12 cards at a time for instant initial open
+    const BATCH_SIZE = 12;
     let currentFilter = "all";
     let filteredList = productsData;
     let renderedCount = 0;
@@ -244,7 +296,7 @@
     const lbSpinner = document.getElementById("lb-spinner");
 
     function createCardHTML(item, globalIndex) {
-      const isPriority = globalIndex < 4; // Prioritize first row above the fold
+      const isPriority = globalIndex < 4;
       const waText = encodeURIComponent(`Hello LSSE, I am interested in "${item.title}" (${item.image}). Please share price and availability.`);
       const imgSrc = encodeURI(item.image);
 
@@ -305,6 +357,10 @@
 
     function renderProducts(filter = "all") {
       currentFilter = filter;
+      if (filter === "accessories") {
+        document.getElementById("accessories-section")?.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
       filteredList = filter === "all" ? productsData : productsData.filter(p => p.category === filter);
       renderedCount = 0;
       grid.innerHTML = "";
@@ -319,7 +375,7 @@
       appendNextBatch();
     }
 
-    // Infinite scroll using IntersectionObserver (loads next 12 automatically)
+    // Infinite scroll
     const observer = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting && renderedCount < filteredList.length) {
         appendNextBatch();
@@ -329,7 +385,7 @@
 
     loadMoreBtn.addEventListener("click", appendNextBatch);
 
-    // Event delegation for image clicks (faster than 60 inline onclicks)
+    // Event delegation for image clicks
     grid.addEventListener("click", (e) => {
       const trigger = e.target.closest("[data-index]");
       if (!trigger) return;
@@ -366,7 +422,6 @@
       lbImg.src = src;
       lbImg.alt = item.title;
 
-      // Preload next & previous image in background for instant switching
       const nextItem = filteredList[(activeLightboxIndex + 1) % filteredList.length];
       if (nextItem) new Image().src = encodeURI(nextItem.image);
     }
@@ -396,8 +451,121 @@
       if (e.key === "ArrowLeft") showLightboxImage(activeLightboxIndex - 1);
     });
 
+    // =========================================================================
+    // 2. ACCESSORIES DATA & FILTERS (No brand names)
+    // =========================================================================
+    const accessoriesData = [
+      // --- RACKS & CABLES ---
+      { name: "2U / 4U / 6U / 9U Network Racks", tag: "Cables & Racks", type: "cables-racks", icon: "fa-server", desc: "Wall-mount DVR/NVR and networking enclosures with lockable front glass door." },
+      { name: "3+1 CCTV Cable (Indoor & Outdoor)", tag: "Cables & Racks", type: "cables-racks", icon: "fa-wave-square", desc: "High-grade copper coaxial + power cable for clear HD video transmission." },
+      { name: "CAT6 Networking Cable (Indoor & Outdoor)", tag: "Cables & Racks", type: "cables-racks", icon: "fa-network-wired", desc: "High-speed twisted pair Ethernet cable for IP cameras and networking." },
+
+      // --- NETWORKING ACCESSORIES ---
+      { name: "4 / 8 / 16 Port PoE Switches", tag: "Networking", type: "network-acc", icon: "fa-diagram-project", desc: "Unmanaged and managed PoE switches for IP cameras and access points." },
+      { name: "Gigabit Ethernet Switches (5 / 8 / 16 / 24 Port)", tag: "Networking", type: "network-acc", icon: "fa-ethernet", desc: "High-speed desktop and rackmount LAN switches for office networks." },
+      { name: "Outdoor Point-to-Point Wireless CPE", tag: "Networking", type: "network-acc", icon: "fa-wifi", desc: "Long-range outdoor wireless bridges for building-to-building connectivity." },
+      { name: "24-Port Patch Panel & Cable Manager", tag: "Networking", type: "network-acc", icon: "fa-bars-staggered", desc: "Rackmount structured cabling patch panels and horizontal wire managers." },
+      { name: "CAT6 Patch Cords (1M / 2M / 3M / 5M)", tag: "Networking", type: "network-acc", icon: "fa-plug", desc: "Factory-crimped molded patch cables for racks, routers, and desktops." },
+      { name: "RJ45 Connectors, Boots & Keystone Jacks", tag: "Networking", type: "network-acc", icon: "fa-link", desc: "Pass-through RJ45 plugs, strain-relief boots, I/O wall boxes, and faceplates." },
+      { name: "PoE Injector & PoE Splitter", tag: "Networking", type: "network-acc", icon: "fa-bolt", desc: "Power non-PoE devices or add single-port PoE over existing Ethernet cable." },
+      { name: "Rack PDU (6-Socket Power Strip) & Cooling Fan", tag: "Networking", type: "network-acc", icon: "fa-fan", desc: "19-inch rack power distribution units and heavy-duty exhaust cooling fans." },
+
+      // --- CCTV ACCESSORIES & POWER ---
+      { name: "HD Video Balun", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-plug", desc: "Passive HD video transceiver for transmitting CCTV signal over CAT6 cable." },
+      { name: "Video BNC Connector", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-link", desc: "Precision BNC connector for zero-loss coaxial camera terminations." },
+      { name: "4Ch & 8Ch CCTV Power Supply", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-bolt", desc: "Regulated SMPS power supply box with surge and short-circuit protection." },
+      { name: "16Ch CCTV Power Supply", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-bolt", desc: "Heavy-duty 16-channel power supply unit for multi-camera installations." },
+      { name: "Surveillance Micro SD Card (32GB–256GB)", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-sd-card", desc: "High-endurance memory card built for 24/7 continuous camera recording." },
+      { name: "Outdoor CCTV Camera Housing", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-shield", desc: "Weatherproof protective enclosure for box cameras in harsh outdoor sites." },
+      { name: "Wall Hanger & Camera Stand", tag: "CCTV & Power", type: "cctv-acc", icon: "fa-video", desc: "Heavy-duty wall mount brackets and stands for dome and bullet cameras." },
+
+      // --- HDMI, KVM & FIBER ---
+      { name: "Fiber Media Converter", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-arrows-left-right", desc: "10/100M and Gigabit optical fiber to Ethernet media converters." },
+      { name: "SFP Fiber Module", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-microchip", desc: "Optical transceiver module for long-distance fiber uplinks." },
+      { name: "HDMI Extender (60M)", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-display", desc: "Extend Full HD DVR/NVR display up to 60 meters over single CAT6 cable." },
+      { name: "KVM Extender (60M / 120M / 200M)", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-computer-mouse", desc: "Control DVR/NVR mouse and monitor remotely from control room over LAN/CAT6." },
+      { name: "HDMI Cable (1.5M to 30M)", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-tv", desc: "High-speed shielded HDMI cables in lengths from 1.5m up to 30m." },
+      { name: "HDMI Switch & Splitter", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-code-branch", desc: "2-port and 4-port HDMI splitters/switches for multi-monitor CCTV walls." },
+      { name: "USB to Ethernet Extender & VGA Switch", tag: "HDMI & Fiber", type: "hdmi-net", icon: "fa-usb", desc: "USB extension over Ethernet and multi-PC VGA switching unit." },
+
+      // --- ACCESS CONTROL, LOCKS & CARDS ---
+      { name: "Access Control & Keypad Terminals", tag: "Access & Locks", type: "access-locks", icon: "fa-key", desc: "Standalone RFID and PIN door access control keypads." },
+      { name: "Slave Fingerprint & RFID Readers", tag: "Access & Locks", type: "access-locks", icon: "fa-fingerprint", desc: "RS485 and Wiegand slave fingerprint/proximity readers for access controllers." },
+      { name: "300 LBS & 600 LBS EM Locks", tag: "Access & Locks", type: "access-locks", icon: "fa-lock", desc: "Electromagnetic single-door locks with holding force for wood and metal doors." },
+      { name: "1200 LBS & Double Door EM Lock", tag: "Access & Locks", type: "access-locks", icon: "fa-lock", desc: "High-security heavy-duty and double-leaf electromagnetic door locks." },
+      { name: "Drop Bolt, Strike & Glass Door Locks", tag: "Access & Locks", type: "access-locks", icon: "fa-door-closed", desc: "Specialized electric bolt and strike locks for frameless glass and wooden doors." },
+      { name: "L, U, ZL & Glass Door Brackets", tag: "Access & Locks", type: "access-locks", icon: "fa-screwdriver-wrench", desc: "Mounting brackets for inward-opening, narrow-frame, and glass doors." },
+      { name: "Exit Switch, No-Touch Sensor & Door Loop", tag: "Access & Locks", type: "access-locks", icon: "fa-hand-pointer", desc: "Touchless IR exit sensors, metal push buttons, and armored door loops." },
+      { name: "12V Access Control Power Supply UPS", tag: "Access & Locks", type: "access-locks", icon: "fa-battery-full", desc: "12V DC access control power box with battery backup support." },
+      { name: "RFID Cards, Key Tags & MIFARE Cards", tag: "Access & Locks", type: "access-locks", icon: "fa-id-card", desc: "125KHz thin/thick proximity cards, MIFARE smart cards, key fobs, and card writer." },
+
+      // --- FIRE & BURGLAR ALARM SYSTEMS ---
+      { name: "Wireless GSM Intrusion Alarm Panel", tag: "Alarms", type: "alarms-fire", icon: "fa-shield-halved", desc: "Central alarm control panel with instant SMS and phone call alerts." },
+      { name: "Rolling Shutter Contact Sensor", tag: "Alarms", type: "alarms-fire", icon: "fa-shop-lock", desc: "Heavy-duty magnetic sensor for shop shutters and warehouse doors." },
+      { name: "Magnetic Door & Window Sensor", tag: "Alarms", type: "alarms-fire", icon: "fa-door-open", desc: "Wired and wireless contact sensors to detect forced door or window entry." },
+      { name: "PIR Motion Detector", tag: "Alarms", type: "alarms-fire", icon: "fa-person-walking", desc: "Infrared indoor motion sensor for unauthorized movement detection." },
+      { name: "Photoelectric Smoke Detector", tag: "Alarms", type: "alarms-fire", icon: "fa-fire-flame-curved", desc: "Ceiling-mounted smoke and fire sensor for early hazard alerts." },
+      { name: "Heat & LPG Gas Leak Detector", tag: "Alarms", type: "alarms-fire", icon: "fa-fire-extinguisher", desc: "Thermal and combustible gas leak sensors for kitchens and utility areas." },
+      { name: "Manual Call Point (MCP) & Strobe Hooter", tag: "Alarms", type: "alarms-fire", icon: "fa-bullhorn", desc: "Break-glass fire alert switch, loud sirens, and flashing strobe hooters." },
+      { name: "Panic / SOS Button & Keyfob Remote", tag: "Alarms", type: "alarms-fire", icon: "fa-circle-exclamation", desc: "One-touch emergency alert button and arm/disarm remote controllers." },
+
+      // --- HOME AUTOMATION ACCESSORIES ---
+      { name: "Wi-Fi Smart Touch Switch Panels", tag: "Smart Home", type: "automation-acc", icon: "fa-hand-pointer", desc: "Tempered glass touch panels (2/4/6/8 gang) with mobile app and voice control." },
+      { name: "Smart Wi-Fi Retrofit Modules", tag: "Smart Home", type: "automation-acc", icon: "fa-microchip", desc: "Compact hidden relay modules that automate existing regular switches." },
+      { name: "Smart Fan Regulator & Light Dimmer", tag: "Smart Home", type: "automation-acc", icon: "fa-fan", desc: "App-controlled stepless fan speed regulators and brightness dimmers." },
+      { name: "Smart Plug (10A / 16A Heavy Duty)", tag: "Smart Home", type: "automation-acc", icon: "fa-plug-circle-bolt", desc: "Energy-monitoring smart sockets for ACs, geysers, and home appliances." },
+      { name: "Smart Curtain Motor & Track", tag: "Smart Home", type: "automation-acc", icon: "fa-window-maximize", desc: "Motorized curtain controls with remote, schedule, and voice operation." },
+      { name: "Smart IR Blaster (Universal Remote)", tag: "Smart Home", type: "automation-acc", icon: "fa-tower-broadcast", desc: "Control AC, TV, and set-top boxes from your smartphone anywhere." },
+      { name: "Smart Door Lock (Fingerprint & PIN)", tag: "Smart Home", type: "automation-acc", icon: "fa-lock", desc: "Keyless main-door lock with fingerprint, passcode, RFID, and app unlock." },
+      { name: "Smart Video Doorbell", tag: "Smart Home", type: "automation-acc", icon: "fa-bell", desc: "Wi-Fi doorbell camera with motion alerts and live two-way audio talk." }
+    ];
+
+    const accGrid = document.getElementById("accessories-grid");
+    const accBtns = document.querySelectorAll(".acc-btn");
+
+    function renderAccessories(filter = "all") {
+      const items = filter === "all" ? accessoriesData : accessoriesData.filter(i => i.type === filter);
+      accGrid.innerHTML = items.map(item => {
+        const waMsg = encodeURIComponent(`Hello LSSE, I need price & availability for "${item.name}".`);
+        return `
+          <div class="glass-card rounded-xl p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <div class="w-9 h-9 rounded-lg bg-sky-500/15 border border-lsse-accent/30 flex items-center justify-center text-lsse-accent">
+                  <i class="fa-solid ${item.icon}"></i>
+                </div>
+                <span class="px-2 py-0.5 rounded bg-lsse-bg border border-lsse-border text-[10px] font-mono text-lsse-accent">${item.tag}</span>
+              </div>
+              <h3 class="text-sm font-bold text-white leading-snug mb-2">${item.name}</h3>
+              <p class="text-[11px] text-lsse-muted leading-relaxed mb-4">${item.desc}</p>
+            </div>
+            <div class="pt-3 border-t border-lsse-border/50 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-slate-300">In Stock</span>
+              <a href="https://wa.me/919885651904?text=${waMsg}" target="_blank" rel="noopener noreferrer"
+                 class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-semibold inline-flex items-center gap-1.5 transition-colors">
+                <i class="fa-brands fa-whatsapp"></i> Enquire
+              </a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    accBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        accBtns.forEach(b => {
+          b.classList.remove("bg-lsse-primary", "text-white", "border-lsse-accent");
+          b.classList.add("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+        });
+        btn.classList.add("bg-lsse-primary", "text-white", "border-lsse-accent");
+        btn.classList.remove("bg-lsse-surface", "text-lsse-muted", "border-lsse-border");
+        renderAccessories(btn.dataset.acc);
+      });
+    });
+
     // Initial render
     renderProducts("all");
+    renderAccessories("all");
   </script>
 </body>
 </html>
